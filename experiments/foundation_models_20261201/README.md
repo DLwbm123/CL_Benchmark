@@ -29,3 +29,11 @@ python - < metrics.py
 ```
 
 The job folders contain the evaluation matrices and checkpoint deltas for local analysis. The result package provides cross-seed aggregates.
+
+## Five-seed follow-up
+
+The [five-seed report](../../results/20261201/FOUNDATION_MODEL_FIVE_SEED_RESULTS_ZH.md) and [aggregate metrics](../../results/20261201/aggregate5.json) cover seven original configurations and online EWC. The original three-seed report remains available.
+
+Use `more.json` with the run commands above for seeds 4 and 5. The existing first-stage anchors for seeds 1–5 must be available for the extension configurations. `extension_plan.json` records those configurations. In each EWC lane, run `extra.py` with the selected configuration serialized into `BUNDLE_CONFIG` and the assigned device in `CUDA_VISIBLE_DEVICES`. Execute each training configuration before its paired test. The expansion configurations document the interrupted run.
+
+Use `METRIC_PLAN=completed_plan.json METRIC_OUTPUT=full_metrics.json python - < summary.py` to obtain the completed methods' metrics from the resulting job records. The released JSON retains cross-seed statistics.
