@@ -1,0 +1,9 @@
+# Native box-prompted SAM and MedSAM on Organ-CL
+
+The evaluation uses frozen SAM and MedSAM ViT-B checkpoints with the respective native preprocessing at 1024 pixels. Both receive identical tight boxes computed from the ground-truth mask on each positive test slice. The stored floating-point gray-scale slices are min-max mapped to uint8 and replicated to RGB before preprocessing. Test labels use the benchmark's uint8 conversion. Case Dice accumulates foreground intersection and denominator over positive slices. The task-level table averages cases within each task and then averages the four tasks. See the [results](RESULTS_ZH.md) for the fixed four-task cohort and interpretation.
+
+Set up the same data root and Segment Anything vendor checkout described in the [companion instructions](../sam/README.md). Place the original SAM ViT-B checkpoint at `weights/a.pth` and MedSAM ViT-B at `weights/b.pth`. Use PyTorch with CUDA, NumPy, h5py, scikit-image and the Segment Anything dependencies. Set `BUNDLE_DATA` to the data root. From a fresh dedicated output directory, use `BUNDLE_CONFIG=A python - <worker.py` for SAM and `BUNDLE_CONFIG=B python - <worker.py` for MedSAM. Set `CUDA_VISIBLE_DEVICES` for each process. Run `python - <report.py` after both runs finish. For the archived run, the optional `corrected` directory holds the repeated UCL-only results with the benchmark's integer label conversion. A new run uses that conversion for every task.
+
+The results are for prompted inference given boxes from annotations. The companion Organ-CL results measure unprompted continual learning. The release includes source and [task-level aggregates](aggregate.json).
+
+[MedSAM inference reference](https://github.com/bowang-lab/MedSAM/blob/main/MedSAM_Inference.py) · [SAM inference reference](https://github.com/facebookresearch/segment-anything/blob/main/segment_anything/predictor.py)
