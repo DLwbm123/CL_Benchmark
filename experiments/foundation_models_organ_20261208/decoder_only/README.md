@@ -1,0 +1,7 @@
+# Organ-CL SAM decoder-only control
+
+The decoder-only arm freezes the SAM ViT-B image and prompt encoders and trains the current task's mask decoder without LoRA. Earlier decoders and the IoU prediction head are frozen. The decoder initializes from the same SAM checkpoint as the companion arms. All five seeds share the same task order, task-aware inference, data splits, training schedule, and foreground Dice definitions as the [SAM comparison](../sam/README.md).
+
+Use the data, weights, and Python environment in the companion instructions. Copy the sibling `sam/worker.py` into the run directory, and use `sam/aggregate.json` as `sam_lora_reference.json` there. Set `DEADLINE_EPOCH` to the Unix-time deadline and use an outer timeout within 23 hours and 55 minutes. Align the GPU identifiers across the three JSON files before dispatch. Run `python - <dispatch.py` from the run directory. A preflight verifies that the optimizer uses only decoder parameters, that old decoders stay fixed, and that all four validation stages produce scores. The formal queue runs five full training sequences and separate test jobs.
+
+After all jobs finish, `python - <report.py` regenerates the [task-level aggregate](aggregate.json) and computes the SAM + LoRA minus decoder-only differences for matched seeds. See the [results](RESULTS_ZH.md) for the three SAM arms. Weights, HDF5 inputs, checkpoints and case-level evaluation files stay in the run environment.
