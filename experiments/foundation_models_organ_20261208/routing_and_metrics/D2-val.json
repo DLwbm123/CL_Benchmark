@@ -1,0 +1,231 @@
+{
+  "method": "D2",
+  "split": "val",
+  "tasks": [
+    "UtahI",
+    "UCL",
+    "Lits",
+    "brain"
+  ],
+  "router": [
+    {
+      "temperature": 0.05,
+      "validation_nll": 0.0,
+      "validation_confusion": [
+        [
+          5
+        ]
+      ],
+      "nll": 0.0,
+      "confusion": [
+        [
+          5
+        ]
+      ]
+    },
+    {
+      "temperature": 0.05,
+      "validation_nll": 2.386066418758048e-06,
+      "validation_confusion": [
+        [
+          5,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "nll": 2.386066418758048e-06,
+      "confusion": [
+        [
+          5,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "temperature": 0.05,
+      "validation_nll": 8.801834976779332e-06,
+      "validation_confusion": [
+        [
+          5,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          4
+        ]
+      ],
+      "nll": 8.801834976779332e-06,
+      "confusion": [
+        [
+          5,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          4
+        ]
+      ]
+    },
+    {
+      "temperature": 0.05,
+      "validation_nll": 0.00016815783801940042,
+      "validation_confusion": [
+        [
+          5,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          20
+        ]
+      ],
+      "nll": 0.00016815783801940042,
+      "confusion": [
+        [
+          5,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          20
+        ]
+      ]
+    }
+  ],
+  "seeds": {
+    "1": [
+      [
+        {
+          "oracle": 0.757636672258377,
+          "image": 0.757636672258377,
+          "scored": 5,
+          "all_cases": 5,
+          "misses": 0
+        }
+      ],
+      [
+        {
+          "oracle": 0.757636672258377,
+          "image": 0.757636672258377,
+          "scored": 5,
+          "all_cases": 5,
+          "misses": 0
+        },
+        {
+          "oracle": 0.7103185653686523,
+          "image": 0.7103185653686523,
+          "scored": 2,
+          "all_cases": 2,
+          "misses": 0
+        }
+      ],
+      [
+        {
+          "oracle": 0.757636672258377,
+          "image": 0.757636672258377,
+          "scored": 5,
+          "all_cases": 5,
+          "misses": 0
+        },
+        {
+          "oracle": 0.7103185653686523,
+          "image": 0.7103185653686523,
+          "scored": 2,
+          "all_cases": 2,
+          "misses": 0
+        },
+        {
+          "oracle": 0.9255487024784088,
+          "image": 0.9255487024784088,
+          "scored": 4,
+          "all_cases": 4,
+          "misses": 0
+        }
+      ],
+      [
+        {
+          "oracle": 0.757636672258377,
+          "image": 0.757636672258377,
+          "scored": 5,
+          "all_cases": 5,
+          "misses": 0
+        },
+        {
+          "oracle": 0.7103185653686523,
+          "image": 0.7103185653686523,
+          "scored": 2,
+          "all_cases": 2,
+          "misses": 0
+        },
+        {
+          "oracle": 0.9255487024784088,
+          "image": 0.9255487024784088,
+          "scored": 4,
+          "all_cases": 4,
+          "misses": 0
+        },
+        {
+          "oracle": 0.6746266968548298,
+          "image": 0.6746266968548298,
+          "scored": 20,
+          "all_cases": 20,
+          "misses": 0
+        }
+      ]
+    ]
+  },
+  "seconds": 46.623826515860856
+}
