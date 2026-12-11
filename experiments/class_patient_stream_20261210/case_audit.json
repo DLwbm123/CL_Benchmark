@@ -1,0 +1,47 @@
+{
+  "raw_ct_pairs": 60,
+  "processed_block_count": 87,
+  "min_sparse_match_dice": 1.0,
+  "min_margin_over_second_candidate": 0.08171206225680938,
+  "training_by_stage": [
+    15,
+    15,
+    15
+  ],
+  "validation_by_stage": [
+    2,
+    2,
+    2
+  ],
+  "all_train": 45,
+  "all_val": 6,
+  "all_test": 9,
+  "stage_train_intersections": [
+    [
+      15,
+      0,
+      0
+    ],
+    [
+      0,
+      15,
+      0
+    ],
+    [
+      0,
+      0,
+      15
+    ]
+  ],
+  "split_intersections": [
+    0,
+    0,
+    0
+  ],
+  "test_challenge_numbering": {
+    "1000-series": 3,
+    "2000-series": 6
+  },
+  "identical_test_order_across_files": true,
+  "exact_full_stage1_label_blocks_verified": 15
+}
