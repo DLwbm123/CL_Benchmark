@@ -1,0 +1,48 @@
+{
+  "primary": "fixed",
+  "metric": "cosine",
+  "locked": true,
+  "retention": "training sufficient statistics only",
+  "validation": {
+    "moving_cosine": {
+      "pass_all": false,
+      "minimum_macro": 0.25,
+      "maximum_gap": 0.3338611591697302
+    },
+    "moving_mahalanobis": {
+      "pass_all": false,
+      "minimum_macro": 0.25,
+      "maximum_gap": 0.4000773076967433
+    },
+    "fixed_cosine": {
+      "pass_all": true,
+      "minimum_macro": 1.0,
+      "maximum_gap": 0.0
+    },
+    "fixed_mahalanobis": {
+      "pass_all": true,
+      "minimum_macro": 1.0,
+      "maximum_gap": 0.0
+    },
+    "compact_cosine": {
+      "pass_all": false,
+      "minimum_macro": 0.8333333333333334,
+      "maximum_gap": 0.0037936150009947323
+    },
+    "compact_mahalanobis": {
+      "pass_all": false,
+      "minimum_macro": 0.875,
+      "maximum_gap": 0.002845211250746038
+    },
+    "input_cosine": {
+      "pass_all": true,
+      "minimum_macro": 1.0,
+      "maximum_gap": 0.0
+    },
+    "input_mahalanobis": {
+      "pass_all": true,
+      "minimum_macro": 1.0,
+      "maximum_gap": 0.0
+    }
+  }
+}
