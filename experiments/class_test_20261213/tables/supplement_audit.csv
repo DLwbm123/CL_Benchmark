@@ -1,0 +1,80 @@
+track,arm,method,seed,status,max_local_gap_pp,WCD_shift_pp,max_native_class_gap_pp
+supplement,extra_cit,CIT,1,ok,0.015502404,0.000394115,
+supplement,extra_cit,CIT,2,ok,0.00717627,0.011145247,
+supplement,extra_cit,CIT,3,ok,0.005028639,1.073e-06,
+supplement,extra_cit,CIT,4,ok,0.012615963,-0.007766318,
+supplement,extra_cit,CIT,5,ok,0.009082338,0.01032107,
+supplement,extra_clip_cis,CLIP-CIS,1,ok,0.004621034,0.009274851,
+supplement,extra_clip_cis,CLIP-CIS,2,ok,0.00515981,0.018108209,
+supplement,extra_clip_cis,CLIP-CIS,3,ok,0.006516915,-0.001118975,
+supplement,extra_clip_cis,CLIP-CIS,4,ok,0.002864501,-0.017811199,
+supplement,extra_clip_cis,CLIP-CIS,5,ok,0.001498365,-0.008786548,
+supplement,extra_conuseg,ConUSEG,1,ok,0.006526453,0.010471791,
+supplement,extra_conuseg,ConUSEG,2,ok,0.002803919,-0.008940848,
+supplement,extra_conuseg,ConUSEG,3,ok,0.003535188,0.000192458,
+supplement,extra_conuseg,ConUSEG,4,ok,0.003762449,0.001174254,
+supplement,extra_conuseg,ConUSEG,5,ok,0.005331011,0.017870794,
+supplement,extra_ewf,EWF,1,ok,0.008662133,-0.011618023,
+supplement,extra_ewf,EWF,2,ok,0.011386995,-0.000764814,
+supplement,extra_ewf,EWF,3,ok,0.025438059,0.010505443,
+supplement,extra_ewf,EWF,4,ok,0.010755598,-0.022735774,
+supplement,extra_ewf,EWF,5,ok,0.013962483,-0.008452128,
+supplement,extra_ldka,LDKA,1,ok,0.006599963,-0.036239311,
+supplement,extra_ldka,LDKA,2,ok,0.002816344,-0.00923446,
+supplement,extra_ldka,LDKA,3,ok,0.009260665,-0.009710482,
+supplement,extra_ldka,LDKA,4,ok,0.004923977,-0.000353625,
+supplement,extra_ldka,LDKA,5,ok,0.022594324,-0.012612605,
+supplement,extra_lgkd,LGKD,1,ok,0.007184596,0.002027235,
+supplement,extra_lgkd,LGKD,3,ok,0.011536526,-0.006813107,
+supplement,extra_lgkd,LGKD,4,ok,0.012904748,-0.00183802,
+supplement,extra_lgkd,LGKD,5,ok,0.011184167,0.000757062,
+supplement,extra_nest,NeST,1,ok,0.013179166,-0.012058091,
+supplement,extra_nest,NeST,2,ok,0.02037741,0.009720424,
+supplement,extra_nest,NeST,3,ok,0.006409832,-0.008769509,
+supplement,extra_nest,NeST,4,ok,0.007695092,0.009150662,
+supplement,extra_nest,NeST,5,ok,0.010096253,-0.018237492,
+supplement,extra_pcdd,PCDD,1,ok,0.030978523,0.009271854,
+supplement,extra_pcdd,PCDD,2,ok,0.003228387,0.008906099,
+supplement,extra_pcdd,PCDD,3,ok,0.006545099,0.018908627,
+supplement,extra_pcdd,PCDD,4,ok,0.002683118,0.009505612,
+supplement,extra_pcdd,PCDD,5,ok,0.003063369,0.00950645,
+supplement,extra_rebac,ReBac,1,ok,0.010796046,0.01974606,
+supplement,extra_rebac,ReBac,2,ok,0.009304583,-0.009837789,
+supplement,extra_rebac,ReBac,3,ok,0.013290064,0.000453222,
+supplement,extra_rebac,ReBac,4,ok,0.006955512,0.019097806,
+supplement,extra_rebac,ReBac,5,ok,0.007911804,-0.004606608,
+native,native_C1,MedSAM head,1,ok,,,6.72e-07
+native,native_C1,MedSAM head,2,ok,,,1.138e-06
+native,native_C1,MedSAM head,3,ok,,,1.151e-06
+native,native_C1,MedSAM head,4,ok,,,4.01e-07
+native,native_C1,MedSAM head,5,ok,,,6.77e-07
+native,native_C2,MedSAM + LoRA,1,ok,,,7.59e-07
+native,native_C2,MedSAM + LoRA,2,ok,,,8.47e-07
+native,native_C2,MedSAM + LoRA,3,ok,,,1.049e-06
+native,native_C2,MedSAM + LoRA,4,ok,,,8.52e-07
+native,native_C2,MedSAM + LoRA,5,ok,,,1.151e-06
+native,native_C3,MedSAM + LoRA + MiB,1,ok,,,7.59e-07
+native,native_C3,MedSAM + LoRA + MiB,2,ok,,,8.41e-07
+native,native_C3,MedSAM + LoRA + MiB,3,ok,,,1.049e-06
+native,native_C3,MedSAM + LoRA + MiB,4,ok,,,1.005e-06
+native,native_C3,MedSAM + LoRA + MiB,5,ok,,,1.31e-06
+native,native_sgd_disjoint,Non-CL / disjoint,1,ok,,,0.046282342
+native,native_sgd_disjoint,Non-CL / disjoint,2,ok,,,0.038113317
+native,native_sgd_disjoint,Non-CL / disjoint,3,ok,,,0.022749121
+native,native_sgd_disjoint,Non-CL / disjoint,4,ok,,,0.01692609
+native,native_sgd_disjoint,Non-CL / disjoint,5,ok,,,0.027604893
+native,native_sgd_reuse,Non-CL / reuse,1,ok,,,0.014051354
+native,native_sgd_reuse,Non-CL / reuse,2,ok,,,0.039186201
+native,native_sgd_reuse,Non-CL / reuse,3,ok,,,0.029855355
+native,native_sgd_reuse,Non-CL / reuse,4,ok,,,0.03973828
+native,native_sgd_reuse,Non-CL / reuse,5,ok,,,0.027604893
+native,native_mib_disjoint,MiB / disjoint,1,ok,,,0.022471845
+native,native_mib_disjoint,MiB / disjoint,2,ok,,,0.046732932
+native,native_mib_disjoint,MiB / disjoint,3,ok,,,0.035937393
+native,native_mib_disjoint,MiB / disjoint,4,ok,,,0.023332526
+native,native_mib_disjoint,MiB / disjoint,5,ok,,,0.024786656
+native,native_mib_reuse,MiB / reuse,1,ok,,,0.022812916
+native,native_mib_reuse,MiB / reuse,2,ok,,,0.020171323
+native,native_mib_reuse,MiB / reuse,3,ok,,,0.027365738
+native,native_mib_reuse,MiB / reuse,4,ok,,,0.019784682
+native,native_mib_reuse,MiB / reuse,5,ok,,,0.013464852

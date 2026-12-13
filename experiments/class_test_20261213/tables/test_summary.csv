@@ -1,0 +1,294 @@
+track,arm,method,metric,n,mean,sample_sd,five_seeds
+original,ewc_on,EWC,A-Dice,5,44.398216652,0.387793413,1
+original,ewc_on,EWC,BWTR,5,-64.837434371,0.417557204,1
+original,ewc_on,EWC,RMA,5,1.01006269,0.010457228,1
+original,ewc_on,EWC,WCD,5,59.421051748,0.930977401,1
+original,ewc_on,EWC,foreground,5,18.019674824,0.528561665,1
+original,ewc_on,EWC,MPE,5,0.0,0.0,1
+original,si,SI,A-Dice,5,44.947071693,0.239520067,1
+original,si,SI,BWTR,5,-65.306816786,0.155681906,1
+original,si,SI,RMA,5,1.033763774,0.014408875,1
+original,si,SI,WCD,5,60.911660968,0.457183925,1
+original,si,SI,foreground,5,18.746190936,0.360651442,1
+original,si,SI,MPE,5,0.0,0.0,1
+original,lwf,LwF,A-Dice,1,39.102290443,,0
+original,lwf,LwF,BWTR,1,-63.678855225,,0
+original,lwf,LwF,RMA,1,0.859166391,,0
+original,lwf,LwF,WCD,1,61.195744407,,0
+original,lwf,LwF,foreground,1,9.98302385,,0
+original,lwf,LwF,MPE,1,0.0,,0
+original,er_ml,ER,A-Dice,5,66.586871033,2.402555769,1
+original,er_ml,ER,BWTR,5,-26.449931322,5.137414419,1
+original,er_ml,ER,RMA,5,1.037451801,0.008082572,1
+original,er_ml,ER,WCD,5,59.644164332,1.883472174,1
+original,er_ml,ER,foreground,5,53.162538675,4.515437837,1
+original,er_ml,ER,MPE,5,0.0,0.0,1
+original,gss_ml,GSS,A-Dice,5,44.896610822,0.547581008,1
+original,gss_ml,GSS,BWTR,5,-64.086809139,0.637324032,1
+original,gss_ml,GSS,RMA,5,1.012719355,0.008996038,1
+original,gss_ml,GSS,WCD,5,59.986244821,0.609648189,1
+original,gss_ml,GSS,foreground,5,18.592423012,0.577598283,1
+original,gss_ml,GSS,MPE,5,0.0,0.0,1
+original,gem_ml,GEM,A-Dice,5,69.738014998,3.477447806,1
+original,gem_ml,GEM,BWTR,5,-20.056973548,5.078432093,1
+original,gem_ml,GEM,RMA,5,1.032717113,0.011353333,1
+original,gem_ml,GEM,WCD,5,62.222038606,3.148811837,1
+original,gem_ml,GEM,foreground,5,59.494161438,5.218413193,1
+original,gem_ml,GEM,MPE,5,0.0,0.0,1
+original,gpm,GPM,A-Dice,5,42.356822894,0.781828069,1
+original,gpm,GPM,BWTR,5,-64.307490933,0.213965997,1
+original,gpm,GPM,RMA,5,0.953697784,0.028050544,1
+original,gpm,GPM,WCD,5,59.492486458,0.412052528,1
+original,gpm,GPM,foreground,5,15.719882262,1.007118608,1
+original,gpm,GPM,MPE,5,0.0,0.0,1
+original,agem_ml,AGEM,A-Dice,5,58.870932671,2.550218469,1
+original,agem_ml,AGEM,BWTR,5,-40.649876956,4.623815856,1
+original,agem_ml,AGEM,RMA,5,1.042912376,0.011329888,1
+original,agem_ml,AGEM,WCD,5,56.239154616,2.596964115,1
+original,agem_ml,AGEM,foreground,5,42.352273334,4.118455886,1
+original,agem_ml,AGEM,MPE,5,0.0,0.0,1
+original,der_ml,DER,A-Dice,5,66.310680256,4.06677398,1
+original,der_ml,DER,BWTR,5,-19.724120789,4.56436662,1
+original,der_ml,DER,RMA,5,0.954995232,0.031582443,1
+original,der_ml,DER,WCD,5,62.191535146,2.872241808,1
+original,der_ml,DER,foreground,5,55.855711495,5.777773055,1
+original,der_ml,DER,MPE,5,0.0,0.0,1
+original,derpp_ml,DER++,A-Dice,5,64.280580892,4.238533682,1
+original,derpp_ml,DER++,BWTR,5,-23.328558053,6.777555128,1
+original,derpp_ml,DER++,RMA,5,0.946142142,0.034379505,1
+original,derpp_ml,DER++,WCD,5,63.324471987,4.296261905,1
+original,derpp_ml,DER++,foreground,5,50.897337577,6.570599588,1
+original,derpp_ml,DER++,MPE,5,0.0,0.0,1
+original,fdr_ml,FDR,A-Dice,5,68.848123362,2.236880115,1
+original,fdr_ml,FDR,BWTR,5,-12.110251716,4.305993692,1
+original,fdr_ml,FDR,RMA,5,0.918088922,0.036459269,1
+original,fdr_ml,FDR,WCD,5,62.845294276,1.541273185,1
+original,fdr_ml,FDR,foreground,5,57.721081804,2.420947964,1
+original,fdr_ml,FDR,MPE,5,0.0,0.0,1
+original,pnn,PNN,A-Dice,5,79.704014728,0.568299392,1
+original,pnn,PNN,BWTR,5,0.0,0.0,1
+original,pnn,PNN,RMA,5,1.011685152,0.015712894,1
+original,pnn,PNN,WCD,5,68.864638231,1.502350936,1
+original,pnn,PNN,foreground,5,67.847849305,0.855345729,1
+original,pnn,PNN,MPE,5,1.055884774,0.0,1
+original,dan,DAN,A-Dice,5,75.849264345,1.084630434,1
+original,dan,DAN,BWTR,5,0.0,0.0,1
+original,dan,DAN,RMA,5,0.924549762,0.025967477,1
+original,dan,DAN,WCD,5,61.470671259,1.097186336,1
+original,dan,DAN,foreground,5,31.893357586,0.330419358,1
+original,dan,DAN,controller_WCD,5,55.99663728,1.872732211,1
+original,dan,DAN,controller_fg,5,34.904178945,1.670717432,1
+original,dan,DAN,MPE,5,0.111300074,0.0,1
+original,plop,PLOP,A-Dice,5,73.190175541,2.080372072,1
+original,plop,PLOP,BWTR,5,-10.756616686,2.646462413,1
+original,plop,PLOP,RMA,5,0.999065741,0.010831764,1
+original,plop,PLOP,WCD,5,70.659332203,0.872823168,1
+original,plop,PLOP,foreground,5,58.51298316,3.068804521,1
+original,plop,PLOP,MPE,5,0.0,0.0,1
+original,mib,MiB,A-Dice,5,79.569122308,0.915229613,1
+original,mib,MiB,BWTR,5,-0.288765567,0.813601844,1
+original,mib,MiB,RMA,5,1.013555575,0.013387675,1
+original,mib,MiB,WCD,5,69.650710315,0.794596665,1
+original,mib,MiB,foreground,5,70.11813231,1.787530122,1
+original,mib,MiB,MPE,5,0.0,0.0,1
+original,sgd,Non-CL,A-Dice,5,45.257304314,0.466767259,1
+original,sgd,Non-CL,BWTR,5,-65.447056153,0.121747615,1
+original,sgd,Non-CL,RMA,5,1.043919368,0.017289524,1
+original,sgd,Non-CL,WCD,5,60.87846479,0.26696934,1
+original,sgd,Non-CL,foreground,5,19.080890367,0.646312514,1
+original,sgd,Non-CL,MPE,5,0.0,0.0,1
+repair,lwf_repaired,LwF (repaired),A-Dice,5,38.037000403,0.331775794,1
+repair,lwf_repaired,LwF (repaired),BWTR,5,-61.3080743,1.459028846,1
+repair,lwf_repaired,LwF (repaired),RMA,5,0.807178827,0.026781156,1
+repair,lwf_repaired,LwF (repaired),WCD,5,60.670118787,0.324359384,1
+repair,lwf_repaired,LwF (repaired),foreground,5,8.778221427,0.467964019,1
+repair,lwf_repaired,LwF (repaired),MPE,5,0.0,0.0,1
+partial,joint,Joint (partial labels),A-Dice,5,47.259612226,0.928531199,1
+partial,joint,Joint (partial labels),BWTR,5,-29.193451619,1.890479786,1
+partial,joint,Joint (partial labels),RMA,5,0.674426441,0.007662416,1
+partial,joint,Joint (partial labels),WCD,5,62.366287697,0.560377227,1
+partial,joint,Joint (partial labels),foreground,5,23.77684196,1.054049026,1
+partial,joint,Joint (partial labels),MPE,5,0.0,0.0,1
+reference,rma,Standalone reference,A-Dice,5,43.615256929,0.527354666,1
+reference,rma,Standalone reference,BWTR,5,-64.992331903,0.185842663,1
+reference,rma,Standalone reference,WCD,5,60.113898562,0.37633218,1
+reference,rma,Standalone reference,foreground,5,16.758347065,0.584845035,1
+reference,rma,Standalone reference,MPE,5,0.0,0.0,1
+alternative,agem_r,AGEM-R (regular),A-Dice,5,44.892645067,1.175746859,1
+alternative,agem_r,AGEM-R (regular),BWTR,5,-63.966214175,1.175024862,1
+alternative,agem_r,AGEM-R (regular),RMA,5,1.009910347,0.015497841,1
+alternative,agem_r,AGEM-R (regular),WCD,5,59.57555984,0.537890664,1
+alternative,agem_r,AGEM-R (regular),foreground,5,18.779035426,1.418507925,1
+alternative,agem_r,AGEM-R (regular),MPE,5,0.0,0.0,1
+alternative,agem_r_ml,AGEM-R (ml-),A-Dice,5,55.170918629,2.437425336,1
+alternative,agem_r_ml,AGEM-R (ml-),BWTR,5,-47.581197071,3.671856317,1
+alternative,agem_r_ml,AGEM-R (ml-),RMA,5,1.045790342,0.01070679,1
+alternative,agem_r_ml,AGEM-R (ml-),WCD,5,56.804403212,1.965226746,1
+alternative,agem_r_ml,AGEM-R (ml-),foreground,5,35.554274483,3.254991617,1
+alternative,agem_r_ml,AGEM-R (ml-),MPE,5,0.0,0.0,1
+alternative,hal,HAL (regular),A-Dice,5,30.150349119,0.028486279,1
+alternative,hal,HAL (regular),BWTR,5,-34.917503923,0.30347391,1
+alternative,hal,HAL (regular),RMA,5,0.42598555,0.005652041,1
+alternative,hal,HAL (regular),WCD,5,57.887729264,0.05780006,1
+alternative,hal,HAL (regular),foreground,5,0.034404046,0.048361199,1
+alternative,hal,HAL (regular),MPE,5,0.0,0.0,1
+alternative,hal_ml,HAL (ml-),A-Dice,5,30.167863786,0.085466796,1
+alternative,hal_ml,HAL (ml-),BWTR,5,-35.146309544,0.138203608,1
+alternative,hal_ml,HAL (ml-),RMA,5,0.425773376,0.005750928,1
+alternative,hal_ml,HAL (ml-),WCD,5,57.877295923,0.168881865,1
+alternative,hal_ml,HAL (ml-),foreground,5,0.07872185,0.176027407,1
+alternative,hal_ml,HAL (ml-),MPE,5,0.0,0.0,1
+alternative,er,ER (regular),A-Dice,5,43.963203613,1.556958382,1
+alternative,er,ER (regular),BWTR,5,-60.400467074,1.50617443,1
+alternative,er,ER (regular),RMA,5,0.943611462,0.012245901,1
+alternative,er,ER (regular),WCD,5,58.015069756,1.232212176,1
+alternative,er,ER (regular),foreground,5,17.742377406,2.29838767,1
+alternative,er,ER (regular),MPE,5,0.0,0.0,1
+alternative,gss,GSS (regular),A-Dice,5,43.921513968,0.382638846,1
+alternative,gss,GSS (regular),BWTR,5,-64.024476551,0.378153685,1
+alternative,gss,GSS (regular),RMA,5,0.990193852,0.007509273,1
+alternative,gss,GSS (regular),WCD,5,59.98021407,0.589110522,1
+alternative,gss,GSS (regular),foreground,5,17.478045727,0.488129011,1
+alternative,gss,GSS (regular),MPE,5,0.0,0.0,1
+alternative,gem,GEM (regular),A-Dice,5,42.014046809,0.970336409,1
+alternative,gem,GEM (regular),BWTR,5,-59.30464562,2.395069164,1
+alternative,gem,GEM (regular),RMA,5,0.858772058,0.024421575,1
+alternative,gem,GEM (regular),WCD,5,60.002292941,1.156463382,1
+alternative,gem,GEM (regular),foreground,5,14.755955548,1.054884206,1
+alternative,gem,GEM (regular),MPE,5,0.0,0.0,1
+alternative,agem,AGEM (regular),A-Dice,5,44.432277063,0.543493261,1
+alternative,agem,AGEM (regular),BWTR,5,-60.591775288,1.605823715,1
+alternative,agem,AGEM (regular),RMA,5,0.9323907,0.027571544,1
+alternative,agem,AGEM (regular),WCD,5,58.686870912,1.002249957,1
+alternative,agem,AGEM (regular),foreground,5,18.226691834,1.077288002,1
+alternative,agem,AGEM (regular),MPE,5,0.0,0.0,1
+alternative,der,DER (regular),A-Dice,5,42.956308248,2.591996964,1
+alternative,der,DER (regular),BWTR,5,-62.301422103,0.984081166,1
+alternative,der,DER (regular),RMA,5,0.946032562,0.03662117,1
+alternative,der,DER (regular),WCD,5,60.852507343,0.653226426,1
+alternative,der,DER (regular),foreground,5,16.512328428,3.248608306,1
+alternative,der,DER (regular),MPE,5,0.0,0.0,1
+alternative,derpp,DER++ (regular),A-Dice,5,43.136421174,1.553666697,1
+alternative,derpp,DER++ (regular),BWTR,5,-60.447881104,1.44682535,1
+alternative,derpp,DER++ (regular),RMA,5,0.919257766,0.014120231,1
+alternative,derpp,DER++ (regular),WCD,5,61.034328228,0.416833134,1
+alternative,derpp,DER++ (regular),foreground,5,17.119160798,2.285771493,1
+alternative,derpp,DER++ (regular),MPE,5,0.0,0.0,1
+alternative,fdr,FDR (regular),A-Dice,5,43.254349449,0.729151432,1
+alternative,fdr,FDR (regular),BWTR,5,-53.400236767,4.994834263,1
+alternative,fdr,FDR (regular),RMA,5,0.817777407,0.061755002,1
+alternative,fdr,FDR (regular),WCD,5,60.573937908,0.265652989,1
+alternative,fdr,FDR (regular),foreground,5,16.631519521,1.255111915,1
+alternative,fdr,FDR (regular),MPE,5,0.0,0.0,1
+unnumbered,mer_unnumbered,"MER (ml, unnumbered)",A-Dice,1,48.909928898,,0
+unnumbered,mer_unnumbered,"MER (ml, unnumbered)",BWTR,1,-51.619235707,,0
+unnumbered,mer_unnumbered,"MER (ml, unnumbered)",WCD,1,48.611251977,,0
+unnumbered,mer_unnumbered,"MER (ml, unnumbered)",foreground,1,25.841367886,,0
+unnumbered,mer_unnumbered,"MER (ml, unnumbered)",MPE,1,0.0,,0
+unnumbered,ewc_on_unnumbered,"EWC (ml, unnumbered)",A-Dice,1,48.741227174,,0
+unnumbered,ewc_on_unnumbered,"EWC (ml, unnumbered)",BWTR,1,-56.258720719,,0
+unnumbered,ewc_on_unnumbered,"EWC (ml, unnumbered)",WCD,1,48.346568018,,0
+unnumbered,ewc_on_unnumbered,"EWC (ml, unnumbered)",foreground,1,25.601893799,,0
+unnumbered,ewc_on_unnumbered,"EWC (ml, unnumbered)",MPE,1,0.0,,0
+unnumbered,si_unnumbered,"SI (ml, unnumbered)",A-Dice,1,45.951680697,,0
+unnumbered,si_unnumbered,"SI (ml, unnumbered)",BWTR,1,-64.018547271,,0
+unnumbered,si_unnumbered,"SI (ml, unnumbered)",WCD,1,57.495876162,,0
+unnumbered,si_unnumbered,"SI (ml, unnumbered)",foreground,1,20.390989842,,0
+unnumbered,si_unnumbered,"SI (ml, unnumbered)",MPE,1,0.0,,0
+unnumbered,gpm_unnumbered,"GPM (ml, unnumbered)",A-Dice,1,56.384548685,,0
+unnumbered,gpm_unnumbered,"GPM (ml, unnumbered)",BWTR,1,-35.338528973,,0
+unnumbered,gpm_unnumbered,"GPM (ml, unnumbered)",WCD,1,50.025312202,,0
+unnumbered,gpm_unnumbered,"GPM (ml, unnumbered)",foreground,1,36.843656336,,0
+unnumbered,gpm_unnumbered,"GPM (ml, unnumbered)",MPE,1,0.0,,0
+unnumbered,lwf_unnumbered,"LwF (ml, unnumbered)",A-Dice,1,73.843550674,,0
+unnumbered,lwf_unnumbered,"LwF (ml, unnumbered)",BWTR,1,1.619111113,,0
+unnumbered,lwf_unnumbered,"LwF (ml, unnumbered)",WCD,1,61.222179371,,0
+unnumbered,lwf_unnumbered,"LwF (ml, unnumbered)",foreground,1,61.383137519,,0
+unnumbered,lwf_unnumbered,"LwF (ml, unnumbered)",MPE,1,0.0,,0
+unnumbered,sgd_unnumbered,"Non-CL (ml, unnumbered)",A-Dice,1,45.269236942,,0
+unnumbered,sgd_unnumbered,"Non-CL (ml, unnumbered)",BWTR,1,-65.158812266,,0
+unnumbered,sgd_unnumbered,"Non-CL (ml, unnumbered)",WCD,1,56.850401847,,0
+unnumbered,sgd_unnumbered,"Non-CL (ml, unnumbered)",foreground,1,19.180080146,,0
+unnumbered,sgd_unnumbered,"Non-CL (ml, unnumbered)",MPE,1,0.0,,0
+supplement,extra_cit,CIT,A-Dice,5,80.50614896,0.809000334,1
+supplement,extra_cit,CIT,BWTR,5,-1.692823268,0.419512885,1
+supplement,extra_cit,CIT,RMA,5,1.032496252,0.024230111,1
+supplement,extra_cit,CIT,WCD,5,79.904919037,1.054172645,1
+supplement,extra_cit,CIT,foreground,5,72.574193365,1.045551823,1
+supplement,extra_cit,CIT,MPE,5,0.0,0.0,1
+supplement,extra_clip_cis,CLIP-CIS,A-Dice,5,82.832647354,0.748833448,1
+supplement,extra_clip_cis,CLIP-CIS,BWTR,5,-1.350105182,0.891992441,1
+supplement,extra_clip_cis,CLIP-CIS,RMA,5,1.061953928,0.01342691,1
+supplement,extra_clip_cis,CLIP-CIS,WCD,5,63.386193268,1.241074873,1
+supplement,extra_clip_cis,CLIP-CIS,foreground,5,74.03545762,0.957048996,1
+supplement,extra_clip_cis,CLIP-CIS,MPE,5,0.0,0.0,1
+supplement,extra_conuseg,ConUSEG,A-Dice,5,82.628547422,0.839173495,1
+supplement,extra_conuseg,ConUSEG,BWTR,5,-1.547307969,0.196246767,1
+supplement,extra_conuseg,ConUSEG,RMA,5,1.051124885,0.016627305,1
+supplement,extra_conuseg,ConUSEG,WCD,5,68.69713369,1.078627637,1
+supplement,extra_conuseg,ConUSEG,foreground,5,73.730502378,1.105673265,1
+supplement,extra_conuseg,ConUSEG,MPE,5,0.0,0.0,1
+supplement,extra_ewf,EWF,A-Dice,5,54.635949803,2.515525997,1
+supplement,extra_ewf,EWF,BWTR,5,-0.007535295,1.081542432,1
+supplement,extra_ewf,EWF,RMA,5,0.527535364,0.038653987,1
+supplement,extra_ewf,EWF,WCD,5,60.869486941,1.369411303,1
+supplement,extra_ewf,EWF,foreground,5,37.700593424,3.130869731,1
+supplement,extra_ewf,EWF,MPE,5,0.0,0.0,1
+supplement,extra_ldka,LDKA,A-Dice,5,48.512361801,0.986247394,1
+supplement,extra_ldka,LDKA,BWTR,5,1.331167576,0.417216336,1
+supplement,extra_ldka,LDKA,RMA,5,0.425779856,0.005752375,1
+supplement,extra_ldka,LDKA,WCD,5,57.493229904,3.930599676,1
+supplement,extra_ldka,LDKA,foreground,5,29.589577119,1.058607171,1
+supplement,extra_ldka,LDKA,MPE,5,0.0,0.0,1
+supplement,extra_lgkd,LGKD,A-Dice,4,77.640423911,0.979415661,0
+supplement,extra_lgkd,LGKD,BWTR,4,-3.186782564,0.715637777,0
+supplement,extra_lgkd,LGKD,RMA,4,1.0022869,0.025892797,0
+supplement,extra_lgkd,LGKD,WCD,4,70.715583292,0.805279334,0
+supplement,extra_lgkd,LGKD,foreground,4,69.141198343,1.797056003,0
+supplement,extra_lgkd,LGKD,MPE,4,0.0,0.0,0
+supplement,extra_nest,NeST,A-Dice,5,79.35655386,0.76651551,1
+supplement,extra_nest,NeST,BWTR,5,-2.043841486,0.750963961,1
+supplement,extra_nest,NeST,RMA,5,1.022495919,0.017484062,1
+supplement,extra_nest,NeST,WCD,5,69.969501199,0.786557541,1
+supplement,extra_nest,NeST,foreground,5,70.989148433,0.87134114,1
+supplement,extra_nest,NeST,MPE,5,0.0,0.0,1
+supplement,extra_pcdd,PCDD,A-Dice,5,49.932497331,1.801878449,1
+supplement,extra_pcdd,PCDD,BWTR,5,-29.377728472,2.488093346,1
+supplement,extra_pcdd,PCDD,RMA,5,0.706047362,0.061885691,1
+supplement,extra_pcdd,PCDD,WCD,5,35.846659728,0.798741614,1
+supplement,extra_pcdd,PCDD,foreground,5,14.494581708,1.676528513,1
+supplement,extra_pcdd,PCDD,MPE,5,0.0,0.0,1
+supplement,extra_rebac,ReBac,A-Dice,5,69.991119533,1.958350353,1
+supplement,extra_rebac,ReBac,BWTR,5,-6.459086257,0.852912525,1
+supplement,extra_rebac,ReBac,RMA,5,0.857790743,0.034027709,1
+supplement,extra_rebac,ReBac,WCD,5,69.578630538,1.186926845,1
+supplement,extra_rebac,ReBac,foreground,5,62.594020179,2.788967225,1
+supplement,extra_rebac,ReBac,MPE,5,0.0,0.0,1
+native,native_C1,MedSAM head,foreground,5,17.068809673,0.423416932,1
+native,native_C1,MedSAM head,old,5,0.0,0.0,1
+native,native_C1,MedSAM head,new,5,59.740833854,1.481959262,1
+native,native_C1,MedSAM head,old_BWT,5,-71.589472162,0.696753015,1
+native,native_C2,MedSAM + LoRA,foreground,5,19.604420053,0.652192401,1
+native,native_C2,MedSAM + LoRA,old,5,0.0,0.0,1
+native,native_C2,MedSAM + LoRA,new,5,68.615470186,2.282673403,1
+native,native_C2,MedSAM + LoRA,old_BWT,5,-76.386841199,1.146680508,1
+native,native_C3,MedSAM + LoRA + MiB,foreground,5,74.569697923,0.342176306,1
+native,native_C3,MedSAM + LoRA + MiB,old,5,78.146506769,0.219924178,1
+native,native_C3,MedSAM + LoRA + MiB,new,5,65.627675807,0.802695081,1
+native,native_C3,MedSAM + LoRA + MiB,old_BWT,5,1.902753802,0.495660499,1
+native,native_sgd_disjoint,Non-CL / disjoint,foreground,5,18.671500155,0.388448201,1
+native,native_sgd_disjoint,Non-CL / disjoint,old,5,0.0,0.0,1
+native,native_sgd_disjoint,Non-CL / disjoint,new,5,65.350250542,1.359568702,1
+native,native_sgd_disjoint,Non-CL / disjoint,old_BWT,5,-71.828174916,0.270737655,1
+native,native_sgd_reuse,Non-CL / reuse,foreground,5,20.525965662,0.271676536,1
+native,native_sgd_reuse,Non-CL / reuse,old,5,0.0,0.0,1
+native,native_sgd_reuse,Non-CL / reuse,new,5,71.840879816,0.950867876,1
+native,native_sgd_reuse,Non-CL / reuse,old_BWT,5,-72.773504809,0.290867751,1
+native,native_mib_disjoint,MiB / disjoint,foreground,5,70.182568157,0.936210954,1
+native,native_mib_disjoint,MiB / disjoint,old,5,73.233984104,0.79354074,1
+native,native_mib_disjoint,MiB / disjoint,new,5,62.554028291,1.616248693,1
+native,native_mib_disjoint,MiB / disjoint,old_BWT,5,2.326582494,0.560358128,1
+native,native_mib_reuse,MiB / reuse,foreground,5,73.573923723,0.606372434,1
+native,native_mib_reuse,MiB / reuse,old,5,75.266704931,0.644662381,1
+native,native_mib_reuse,MiB / reuse,new,5,69.341970703,1.679578178,1
+native,native_mib_reuse,MiB / reuse,old_BWT,5,2.884859866,0.5441607,1
