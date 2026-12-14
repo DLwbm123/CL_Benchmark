@@ -1,0 +1,208 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="879" viewBox="0 0 1120 879" role="img" aria-labelledby="title desc">
+<title id="title">Class-CL reference on the shared held-out set</title>
+<desc id="desc">Each row shows all five seed scores. The lower panel separates seven whole-heart structures under full supervision.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-variant-numeric="tabular-nums">
+<text x="40" y="43" text-anchor="start" fill="#102f40" font-weight="700" font-size="29">Full supervision on the Class-CL test set</text>
+<text x="40" y="76" text-anchor="start" fill="#536c79" font-weight="400" font-size="16">MMWHS CT    /    45 training patients    /    9 shared test patients    /    5 seeds per row</text>
+<path d="M40,98 L1080,98" stroke="#c6d7df" stroke-width="1"/>
+<text x="40" y="137" text-anchor="start" fill="#102f40" font-weight="700" font-size="17">Training setting</text>
+<text x="240" y="137" text-anchor="start" fill="#102f40" font-weight="700" font-size="17">Local A-Dice (%)</text>
+<text x="680" y="137" text-anchor="start" fill="#102f40" font-weight="700" font-size="17">Whole-heart foreground Dice (%)</text>
+<text x="40" y="165" text-anchor="start" fill="#536c79" font-weight="400" font-size="13">Fixed display order</text>
+<path d="M240.0,172 L240.0,406" stroke="#dee7eb" stroke-width="1"/>
+<text x="240.0" y="165" text-anchor="middle" fill="#536c79" font-weight="400" font-size="13">30</text>
+<path d="M282.0,172 L282.0,406" stroke="#dee7eb" stroke-width="1"/>
+<text x="282.0" y="165" text-anchor="middle" fill="#536c79" font-weight="400" font-size="13">40</text>
+<path d="M324.0,172 L324.0,406" stroke="#dee7eb" stroke-width="1"/>
+<text x="324.0" y="165" text-anchor="middle" fill="#536c79" font-weight="400" font-size="13">50</text>
+<path d="M366.0,172 L366.0,406" stroke="#dee7eb" stroke-width="1"/>
+<text x="366.0" y="165" text-anchor="middle" fill="#536c79" font-weight="400" font-size="13">60</text>
+<path d="M408.0,172 L408.0,406" stroke="#dee7eb" stroke-width="1"/>
+<text x="408.0" y="165" text-anchor="middle" fill="#536c79" font-weight="400" font-size="13">70</text>
+<path d="M450.0,172 L450.0,406" stroke="#dee7eb" stroke-width="1"/>
+<text x="450.0" y="165" text-anchor="middle" fill="#536c79" font-weight="400" font-size="13">80</text>
+<path d="M492.0,172 L492.0,406" stroke="#dee7eb" stroke-width="1"/>
+<text x="492.0" y="165" text-anchor="middle" fill="#536c79" font-weight="400" font-size="13">90</text>
+<path d="M680.0,172 L680.0,406" stroke="#dee7eb" stroke-width="1"/>
+<text x="680.0" y="165" text-anchor="middle" fill="#536c79" font-weight="400" font-size="13">30</text>
+<path d="M722.0,172 L722.0,406" stroke="#dee7eb" stroke-width="1"/>
+<text x="722.0" y="165" text-anchor="middle" fill="#536c79" font-weight="400" font-size="13">40</text>
+<path d="M764.0,172 L764.0,406" stroke="#dee7eb" stroke-width="1"/>
+<text x="764.0" y="165" text-anchor="middle" fill="#536c79" font-weight="400" font-size="13">50</text>
+<path d="M806.0,172 L806.0,406" stroke="#dee7eb" stroke-width="1"/>
+<text x="806.0" y="165" text-anchor="middle" fill="#536c79" font-weight="400" font-size="13">60</text>
+<path d="M848.0,172 L848.0,406" stroke="#dee7eb" stroke-width="1"/>
+<text x="848.0" y="165" text-anchor="middle" fill="#536c79" font-weight="400" font-size="13">70</text>
+<path d="M890.0,172 L890.0,406" stroke="#dee7eb" stroke-width="1"/>
+<text x="890.0" y="165" text-anchor="middle" fill="#536c79" font-weight="400" font-size="13">80</text>
+<path d="M932.0,172 L932.0,406" stroke="#dee7eb" stroke-width="1"/>
+<text x="932.0" y="165" text-anchor="middle" fill="#536c79" font-weight="400" font-size="13">90</text>
+<rect x="28" y="184" width="1064" height="42" rx="5" fill="#008071" fill-opacity=".07"/>
+<text x="40" y="211" text-anchor="start" fill="#087b71" font-weight="700" font-size="16">JointTrain · full</text>
+<path d="M479.2,205 L482.3,205" stroke="#087b71" stroke-width="2"/>
+<circle cx="479.2" cy="194.0" r="3.1" fill="#087b71" opacity=".75"/>
+<circle cx="481.49" cy="199.5" r="3.1" fill="#087b71" opacity=".75"/>
+<circle cx="482.3" cy="205.0" r="3.1" fill="#087b71" opacity=".75"/>
+<circle cx="481.72" cy="210.5" r="3.1" fill="#087b71" opacity=".75"/>
+<circle cx="480.0" cy="216.0" r="3.1" fill="#087b71" opacity=".75"/>
+<path d="M480.94,193 L480.94,217" stroke="#102f40" stroke-width="2"/>
+<text x="631" y="210" text-anchor="end" fill="#087b71" font-weight="700" font-size="15">87.37 ± 0.31</text>
+<path d="M904.55,205 L908.25,205" stroke="#087b71" stroke-width="2"/>
+<circle cx="905.19" cy="194.0" r="3.1" fill="#087b71" opacity=".75"/>
+<circle cx="908.25" cy="199.5" r="3.1" fill="#087b71" opacity=".75"/>
+<circle cx="904.95" cy="205.0" r="3.1" fill="#087b71" opacity=".75"/>
+<circle cx="904.55" cy="210.5" r="3.1" fill="#087b71" opacity=".75"/>
+<circle cx="905.68" cy="216.0" r="3.1" fill="#087b71" opacity=".75"/>
+<path d="M905.72,193 L905.72,217" stroke="#102f40" stroke-width="2"/>
+<text x="1071" y="210" text-anchor="end" fill="#087b71" font-weight="700" font-size="15">83.74 ± 0.35</text>
+<text x="40" y="256" text-anchor="start" fill="#536c79" font-weight="700" font-size="16">PNN</text>
+<path d="M445.63,250 L451.45,250" stroke="#536c79" stroke-width="2"/>
+<circle cx="451.45" cy="239.0" r="3.1" fill="#536c79" opacity=".75"/>
+<circle cx="449.48" cy="244.5" r="3.1" fill="#536c79" opacity=".75"/>
+<circle cx="447.0" cy="250.0" r="3.1" fill="#536c79" opacity=".75"/>
+<circle cx="445.63" cy="255.5" r="3.1" fill="#536c79" opacity=".75"/>
+<circle cx="450.22" cy="261.0" r="3.1" fill="#536c79" opacity=".75"/>
+<path d="M448.76,238 L448.76,262" stroke="#102f40" stroke-width="2"/>
+<text x="631" y="255" text-anchor="end" fill="#536c79" font-weight="700" font-size="15">79.70 ± 0.57</text>
+<path d="M834.95,250 L843.97,250" stroke="#536c79" stroke-width="2"/>
+<circle cx="840.92" cy="239.0" r="3.1" fill="#536c79" opacity=".75"/>
+<circle cx="838.54" cy="244.5" r="3.1" fill="#536c79" opacity=".75"/>
+<circle cx="836.42" cy="250.0" r="3.1" fill="#536c79" opacity=".75"/>
+<circle cx="834.95" cy="255.5" r="3.1" fill="#536c79" opacity=".75"/>
+<circle cx="843.97" cy="261.0" r="3.1" fill="#536c79" opacity=".75"/>
+<path d="M838.96,238 L838.96,262" stroke="#102f40" stroke-width="2"/>
+<text x="1071" y="255" text-anchor="end" fill="#536c79" font-weight="700" font-size="15">67.85 ± 0.86</text>
+<text x="40" y="301" text-anchor="start" fill="#536c79" font-weight="700" font-size="16">MiB</text>
+<path d="M443.61,295 L453.07,295" stroke="#536c79" stroke-width="2"/>
+<circle cx="445.59" cy="284.0" r="3.1" fill="#536c79" opacity=".75"/>
+<circle cx="447.76" cy="289.5" r="3.1" fill="#536c79" opacity=".75"/>
+<circle cx="443.61" cy="295.0" r="3.1" fill="#536c79" opacity=".75"/>
+<circle cx="453.07" cy="300.5" r="3.1" fill="#536c79" opacity=".75"/>
+<circle cx="450.92" cy="306.0" r="3.1" fill="#536c79" opacity=".75"/>
+<path d="M448.19,283 L448.19,307" stroke="#102f40" stroke-width="2"/>
+<text x="631" y="300" text-anchor="end" fill="#536c79" font-weight="700" font-size="15">79.57 ± 0.92</text>
+<path d="M840.69,295 L857.19,295" stroke="#536c79" stroke-width="2"/>
+<circle cx="843.13" cy="284.0" r="3.1" fill="#536c79" opacity=".75"/>
+<circle cx="845.72" cy="289.5" r="3.1" fill="#536c79" opacity=".75"/>
+<circle cx="840.69" cy="295.0" r="3.1" fill="#536c79" opacity=".75"/>
+<circle cx="855.74" cy="300.5" r="3.1" fill="#536c79" opacity=".75"/>
+<circle cx="857.19" cy="306.0" r="3.1" fill="#536c79" opacity=".75"/>
+<path d="M848.5,283 L848.5,307" stroke="#102f40" stroke-width="2"/>
+<text x="1071" y="300" text-anchor="end" fill="#536c79" font-weight="700" font-size="15">70.12 ± 1.79</text>
+<text x="40" y="346" text-anchor="start" fill="#536c79" font-weight="700" font-size="16">ER</text>
+<path d="M379.88,340 L405.22,340" stroke="#536c79" stroke-width="2"/>
+<circle cx="405.22" cy="329.0" r="3.1" fill="#536c79" opacity=".75"/>
+<circle cx="392.68" cy="334.5" r="3.1" fill="#536c79" opacity=".75"/>
+<circle cx="389.04" cy="340.0" r="3.1" fill="#536c79" opacity=".75"/>
+<circle cx="401.5" cy="345.5" r="3.1" fill="#536c79" opacity=".75"/>
+<circle cx="379.88" cy="351.0" r="3.1" fill="#536c79" opacity=".75"/>
+<path d="M393.66,328 L393.66,352" stroke="#102f40" stroke-width="2"/>
+<text x="631" y="345" text-anchor="end" fill="#536c79" font-weight="700" font-size="15">66.59 ± 2.40</text>
+<path d="M758.26,340 L800.42,340" stroke="#536c79" stroke-width="2"/>
+<circle cx="800.42" cy="329.0" r="3.1" fill="#536c79" opacity=".75"/>
+<circle cx="773.85" cy="334.5" r="3.1" fill="#536c79" opacity=".75"/>
+<circle cx="760.67" cy="340.0" r="3.1" fill="#536c79" opacity=".75"/>
+<circle cx="793.21" cy="345.5" r="3.1" fill="#536c79" opacity=".75"/>
+<circle cx="758.26" cy="351.0" r="3.1" fill="#536c79" opacity=".75"/>
+<path d="M777.28,328 L777.28,352" stroke="#102f40" stroke-width="2"/>
+<text x="1071" y="345" text-anchor="end" fill="#536c79" font-weight="700" font-size="15">53.16 ± 4.52</text>
+<text x="40" y="391" text-anchor="start" fill="#536c79" font-weight="700" font-size="16">GPM · O</text>
+<path d="M342.91,385 L368.97,385" stroke="#536c79" stroke-width="2"/>
+<circle cx="368.97" cy="374.0" r="3.1" fill="#536c79" opacity=".75"/>
+<circle cx="342.91" cy="379.5" r="3.1" fill="#536c79" opacity=".75"/>
+<circle cx="362.21" cy="385.0" r="3.1" fill="#536c79" opacity=".75"/>
+<circle cx="365.87" cy="390.5" r="3.1" fill="#536c79" opacity=".75"/>
+<circle cx="358.97" cy="396.0" r="3.1" fill="#536c79" opacity=".75"/>
+<path d="M359.79,373 L359.79,397" stroke="#102f40" stroke-width="2"/>
+<text x="631" y="390" text-anchor="end" fill="#536c79" font-weight="700" font-size="15">58.52 ± 2.42</text>
+<path d="M688.15,385 L730.62,385" stroke="#536c79" stroke-width="2"/>
+<circle cx="730.62" cy="374.0" r="3.1" fill="#536c79" opacity=".75"/>
+<circle cx="688.15" cy="379.5" r="3.1" fill="#536c79" opacity=".75"/>
+<circle cx="719.37" cy="385.0" r="3.1" fill="#536c79" opacity=".75"/>
+<circle cx="728.93" cy="390.5" r="3.1" fill="#536c79" opacity=".75"/>
+<circle cx="720.66" cy="396.0" r="3.1" fill="#536c79" opacity=".75"/>
+<path d="M717.55,373 L717.55,397" stroke="#102f40" stroke-width="2"/>
+<text x="1071" y="390" text-anchor="end" fill="#536c79" font-weight="700" font-size="15">38.94 ± 4.08</text>
+<path d="M40,442 L1080,442" stroke="#c6d7df" stroke-width="1"/>
+<text x="40" y="482" text-anchor="start" fill="#102f40" font-weight="700" font-size="21">Whole-heart Dice by structure under full supervision (%)</text>
+<path d="M270.0,527 L270.0,797" stroke="#dee7eb" stroke-width="1"/>
+<text x="270.0" y="520" text-anchor="middle" fill="#536c79" font-weight="400" font-size="13">75</text>
+<path d="M402.4,527 L402.4,797" stroke="#dee7eb" stroke-width="1"/>
+<text x="402.4" y="520" text-anchor="middle" fill="#536c79" font-weight="400" font-size="13">78</text>
+<path d="M534.8,527 L534.8,797" stroke="#dee7eb" stroke-width="1"/>
+<text x="534.8" y="520" text-anchor="middle" fill="#536c79" font-weight="400" font-size="13">81</text>
+<path d="M667.2,527 L667.2,797" stroke="#dee7eb" stroke-width="1"/>
+<text x="667.2" y="520" text-anchor="middle" fill="#536c79" font-weight="400" font-size="13">84</text>
+<path d="M799.6,527 L799.6,797" stroke="#dee7eb" stroke-width="1"/>
+<text x="799.6" y="520" text-anchor="middle" fill="#536c79" font-weight="400" font-size="13">87</text>
+<path d="M932.0,527 L932.0,797" stroke="#dee7eb" stroke-width="1"/>
+<text x="932.0" y="520" text-anchor="middle" fill="#536c79" font-weight="400" font-size="13">90</text>
+<text x="40" y="558" text-anchor="start" fill="#102f40" font-weight="400" font-size="15">Myocardium</text>
+<path d="M525.97,553 L618.07,553" stroke="#087b71" stroke-width="2"/>
+<circle cx="600.93" cy="542.0" r="3.1" fill="#087b71" opacity=".75"/>
+<circle cx="618.07" cy="547.5" r="3.1" fill="#087b71" opacity=".75"/>
+<circle cx="545.32" cy="553.0" r="3.1" fill="#087b71" opacity=".75"/>
+<circle cx="525.97" cy="558.5" r="3.1" fill="#087b71" opacity=".75"/>
+<circle cx="588.67" cy="564.0" r="3.1" fill="#087b71" opacity=".75"/>
+<path d="M575.79,541 L575.79,565" stroke="#102f40" stroke-width="2"/>
+<text x="1071" y="558" text-anchor="end" fill="#087b71" font-weight="700" font-size="15">81.93 ± 0.88</text>
+<text x="40" y="596" text-anchor="start" fill="#102f40" font-weight="400" font-size="15">Left atrium</text>
+<path d="M713.09,591 L798.58,591" stroke="#087b71" stroke-width="2"/>
+<circle cx="713.09" cy="580.0" r="3.1" fill="#087b71" opacity=".75"/>
+<circle cx="783.18" cy="585.5" r="3.1" fill="#087b71" opacity=".75"/>
+<circle cx="782.97" cy="591.0" r="3.1" fill="#087b71" opacity=".75"/>
+<circle cx="781.88" cy="596.5" r="3.1" fill="#087b71" opacity=".75"/>
+<circle cx="798.58" cy="602.0" r="3.1" fill="#087b71" opacity=".75"/>
+<path d="M771.94,579 L771.94,603" stroke="#102f40" stroke-width="2"/>
+<text x="1071" y="596" text-anchor="end" fill="#087b71" font-weight="700" font-size="15">86.37 ± 0.76</text>
+<text x="40" y="634" text-anchor="start" fill="#102f40" font-weight="400" font-size="15">Left ventricle</text>
+<path d="M804.46,629 L861.28,629" stroke="#087b71" stroke-width="2"/>
+<circle cx="852.92" cy="618.0" r="3.1" fill="#087b71" opacity=".75"/>
+<circle cx="861.28" cy="623.5" r="3.1" fill="#087b71" opacity=".75"/>
+<circle cx="804.46" cy="629.0" r="3.1" fill="#087b71" opacity=".75"/>
+<circle cx="826.96" cy="634.5" r="3.1" fill="#087b71" opacity=".75"/>
+<circle cx="838.0" cy="640.0" r="3.1" fill="#087b71" opacity=".75"/>
+<path d="M836.72,617 L836.72,641" stroke="#102f40" stroke-width="2"/>
+<text x="1071" y="634" text-anchor="end" fill="#087b71" font-weight="700" font-size="15">87.84 ± 0.51</text>
+<text x="40" y="672" text-anchor="start" fill="#102f40" font-weight="400" font-size="15">Right atrium</text>
+<path d="M533.73,667 L559.57,667" stroke="#087b71" stroke-width="2"/>
+<circle cx="533.88" cy="656.0" r="3.1" fill="#087b71" opacity=".75"/>
+<circle cx="559.57" cy="661.5" r="3.1" fill="#087b71" opacity=".75"/>
+<circle cx="544.67" cy="667.0" r="3.1" fill="#087b71" opacity=".75"/>
+<circle cx="533.73" cy="672.5" r="3.1" fill="#087b71" opacity=".75"/>
+<circle cx="542.21" cy="678.0" r="3.1" fill="#087b71" opacity=".75"/>
+<path d="M542.81,655 L542.81,679" stroke="#102f40" stroke-width="2"/>
+<text x="1071" y="672" text-anchor="end" fill="#087b71" font-weight="700" font-size="15">81.18 ± 0.24</text>
+<text x="40" y="710" text-anchor="start" fill="#102f40" font-weight="400" font-size="15">Right ventricle</text>
+<path d="M769.49,705 L824.98,705" stroke="#087b71" stroke-width="2"/>
+<circle cx="802.74" cy="694.0" r="3.1" fill="#087b71" opacity=".75"/>
+<circle cx="824.98" cy="699.5" r="3.1" fill="#087b71" opacity=".75"/>
+<circle cx="801.69" cy="705.0" r="3.1" fill="#087b71" opacity=".75"/>
+<circle cx="769.49" cy="710.5" r="3.1" fill="#087b71" opacity=".75"/>
+<circle cx="776.54" cy="716.0" r="3.1" fill="#087b71" opacity=".75"/>
+<path d="M795.09,693 L795.09,717" stroke="#102f40" stroke-width="2"/>
+<text x="1071" y="710" text-anchor="end" fill="#087b71" font-weight="700" font-size="15">86.90 ± 0.51</text>
+<text x="40" y="748" text-anchor="start" fill="#102f40" font-weight="400" font-size="15">Aorta</text>
+<path d="M518.55,743 L676.41,743" stroke="#087b71" stroke-width="2"/>
+<circle cx="604.78" cy="732.0" r="3.1" fill="#087b71" opacity=".75"/>
+<circle cx="676.41" cy="737.5" r="3.1" fill="#087b71" opacity=".75"/>
+<circle cx="623.52" cy="743.0" r="3.1" fill="#087b71" opacity=".75"/>
+<circle cx="625.39" cy="748.5" r="3.1" fill="#087b71" opacity=".75"/>
+<circle cx="518.55" cy="754.0" r="3.1" fill="#087b71" opacity=".75"/>
+<path d="M609.73,731 L609.73,755" stroke="#102f40" stroke-width="2"/>
+<text x="1071" y="748" text-anchor="end" fill="#087b71" font-weight="700" font-size="15">82.70 ± 1.30</text>
+<text x="40" y="786" text-anchor="start" fill="#102f40" font-weight="400" font-size="15">Pulmonary artery</text>
+<path d="M431.36,781 L525.76,781" stroke="#087b71" stroke-width="2"/>
+<circle cx="443.71" cy="770.0" r="3.1" fill="#087b71" opacity=".75"/>
+<circle cx="453.64" cy="775.5" r="3.1" fill="#087b71" opacity=".75"/>
+<circle cx="431.36" cy="781.0" r="3.1" fill="#087b71" opacity=".75"/>
+<circle cx="441.16" cy="786.5" r="3.1" fill="#087b71" opacity=".75"/>
+<circle cx="525.76" cy="792.0" r="3.1" fill="#087b71" opacity=".75"/>
+<path d="M459.13,769 L459.13,793" stroke="#102f40" stroke-width="2"/>
+<text x="1071" y="786" text-anchor="end" fill="#087b71" font-weight="700" font-size="15">79.29 ± 0.86</text>
+<path d="M40,809 L1080,809" stroke="#c6d7df" stroke-width="1"/>
+<text x="40" y="837" text-anchor="start" fill="#536c79" font-weight="400" font-size="14">Dots show seeds 1–5 from top to bottom in each row. Vertical ticks show means. Values give mean ± sample SD.</text>
+<text x="40" y="861" text-anchor="start" fill="#536c79" font-weight="400" font-size="14">Local scores include background and use task-specific channel limits. Whole-heart foreground excludes background.</text>
+</g>
+</svg>
