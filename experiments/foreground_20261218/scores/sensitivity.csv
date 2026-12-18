@@ -1,0 +1,8 @@
+configuration,pairs,reversals,percentage,all_seeds,both_gaps_gt5
+Table 3,231,52,22.5,22,8
+Including PCDD and ReBac,276,57,20.7,24,10
+First controller,231,50,21.6,21,10
+"GPM, scope F",231,50,21.6,22,8
+Both changes,231,49,21.2,20,9
+Without PNN and DAN,190,43,22.6,17,7
+"Without PNN, DAN and GPM",171,37,21.6,12,2
