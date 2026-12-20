@@ -1,0 +1,17 @@
+{
+  "wall_seconds": 29264.61,
+  "bytes_at_exit": 1215406080,
+  "device": "NVIDIA RTX PRO 5000 72GB Blackwell",
+  "torch": "2.7.1+cu128",
+  "stages": 50,
+  "steps_per_stage": 28200,
+  "seeds": 5,
+  "checks": {
+    "elapsed": 5.21,
+    "sanity": "pass",
+    "replay_error": 3.4924596548080444e-10,
+    "step_error": 5.155801773071289e-05,
+    "loss_error": 6.4373016357421875e-06
+  },
+  "completed": true
+}
