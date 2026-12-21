@@ -1,0 +1,24 @@
+{
+  "ted": {
+    "seeds": 5,
+    "count_rows": 1085,
+    "eligible": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ]
+  },
+  "cauaug": {
+    "seeds": 5,
+    "count_rows": 1085,
+    "eligible": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ]
+  }
+}
