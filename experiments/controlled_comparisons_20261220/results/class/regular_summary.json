@@ -1,0 +1,674 @@
+[
+  {
+    "method": "Online EWC",
+    "metric": "FG7",
+    "loss": "CE",
+    "seeds": 5,
+    "mean": 18.043716913250076,
+    "sd": 0.5137763973113345
+  },
+  {
+    "method": "Online EWC",
+    "metric": "FG7",
+    "loss": "UCE",
+    "seeds": 5,
+    "mean": 23.583539763732986,
+    "sd": 3.811260070140063
+  },
+  {
+    "method": "Online EWC",
+    "metric": "FG7",
+    "loss": "UCE minus CE",
+    "seeds": 5,
+    "mean": 5.53982285048291,
+    "sd": 4.016655456301619
+  },
+  {
+    "method": "Online EWC",
+    "metric": "Old5",
+    "loss": "CE",
+    "seeds": 5,
+    "mean": 0.00006778270896985534,
+    "sd": 0.00015156674495568127
+  },
+  {
+    "method": "Online EWC",
+    "metric": "Old5",
+    "loss": "UCE",
+    "seeds": 5,
+    "mean": 7.215263476430545,
+    "sd": 5.332686676621234
+  },
+  {
+    "method": "Online EWC",
+    "metric": "Old5",
+    "loss": "UCE minus CE",
+    "seeds": 5,
+    "mean": 7.215195693721575,
+    "sd": 5.332722526608341
+  },
+  {
+    "method": "Online EWC",
+    "metric": "New2",
+    "loss": "CE",
+    "seeds": 5,
+    "mean": 63.15283973960284,
+    "sd": 1.7980108677058424
+  },
+  {
+    "method": "Online EWC",
+    "metric": "New2",
+    "loss": "UCE",
+    "seeds": 5,
+    "mean": 64.50423048198908,
+    "sd": 1.230473098893041
+  },
+  {
+    "method": "Online EWC",
+    "metric": "New2",
+    "loss": "UCE minus CE",
+    "seeds": 5,
+    "mean": 1.3513907423862463,
+    "sd": 1.87696817033428
+  },
+  {
+    "method": "Online EWC",
+    "metric": "A_Dice",
+    "loss": "CE",
+    "seeds": 5,
+    "mean": 21.342341914526862,
+    "sd": 0.36664796142315315
+  },
+  {
+    "method": "Online EWC",
+    "metric": "A_Dice",
+    "loss": "UCE",
+    "seeds": 5,
+    "mean": 26.408101911194073,
+    "sd": 2.9994446590902504
+  },
+  {
+    "method": "Online EWC",
+    "metric": "A_Dice",
+    "loss": "UCE minus CE",
+    "seeds": 5,
+    "mean": 5.065759996667212,
+    "sd": 3.191380902951536
+  },
+  {
+    "method": "Online EWC",
+    "metric": "BWTR",
+    "loss": "CE",
+    "seeds": 5,
+    "mean": -99.88544210241606,
+    "sd": 0.0917894028434266
+  },
+  {
+    "method": "Online EWC",
+    "metric": "BWTR",
+    "loss": "UCE",
+    "seeds": 5,
+    "mean": -90.8277060167103,
+    "sd": 6.325517454855745
+  },
+  {
+    "method": "Online EWC",
+    "metric": "BWTR",
+    "loss": "UCE minus CE",
+    "seeds": 5,
+    "mean": 9.05773608570577,
+    "sd": 6.338268515635566
+  },
+  {
+    "method": "Online EWC",
+    "metric": "RMA",
+    "loss": "CE",
+    "seeds": 5,
+    "mean": 1.0194591607542214,
+    "sd": 0.021173330788038864
+  },
+  {
+    "method": "Online EWC",
+    "metric": "RMA",
+    "loss": "UCE",
+    "seeds": 5,
+    "mean": 1.0354791283110112,
+    "sd": 0.020270690736513466
+  },
+  {
+    "method": "Online EWC",
+    "metric": "RMA",
+    "loss": "UCE minus CE",
+    "seeds": 5,
+    "mean": 0.016019967556789805,
+    "sd": 0.007302509207521433
+  },
+  {
+    "method": "Online EWC",
+    "metric": "WCD",
+    "loss": "CE",
+    "seeds": 5,
+    "mean": 59.458973059289974,
+    "sd": 0.32538955625325156
+  },
+  {
+    "method": "Online EWC",
+    "metric": "WCD",
+    "loss": "UCE",
+    "seeds": 5,
+    "mean": 52.12648813019036,
+    "sd": 1.8062561009040248
+  },
+  {
+    "method": "Online EWC",
+    "metric": "WCD",
+    "loss": "UCE minus CE",
+    "seeds": 5,
+    "mean": -7.3324849290996195,
+    "sd": 1.9408983913372897
+  },
+  {
+    "method": "Online EWC",
+    "metric": "MYO",
+    "loss": "CE",
+    "seeds": 5,
+    "mean": 0,
+    "sd": 0
+  },
+  {
+    "method": "Online EWC",
+    "metric": "MYO",
+    "loss": "UCE",
+    "seeds": 5,
+    "mean": 14.685737290884,
+    "sd": 4.884927669072445
+  },
+  {
+    "method": "Online EWC",
+    "metric": "MYO",
+    "loss": "UCE minus CE",
+    "seeds": 5,
+    "mean": 14.685737290884,
+    "sd": 4.884927669072445
+  },
+  {
+    "method": "Online EWC",
+    "metric": "LA",
+    "loss": "CE",
+    "seeds": 5,
+    "mean": 0,
+    "sd": 0
+  },
+  {
+    "method": "Online EWC",
+    "metric": "LA",
+    "loss": "UCE",
+    "seeds": 5,
+    "mean": 1.8541848444933595,
+    "sd": 3.050182056187427
+  },
+  {
+    "method": "Online EWC",
+    "metric": "LA",
+    "loss": "UCE minus CE",
+    "seeds": 5,
+    "mean": 1.8541848444933595,
+    "sd": 3.050182056187427
+  },
+  {
+    "method": "Online EWC",
+    "metric": "LV",
+    "loss": "CE",
+    "seeds": 5,
+    "mean": 0,
+    "sd": 0
+  },
+  {
+    "method": "Online EWC",
+    "metric": "LV",
+    "loss": "UCE",
+    "seeds": 5,
+    "mean": 13.143026287848295,
+    "sd": 22.629291205571484
+  },
+  {
+    "method": "Online EWC",
+    "metric": "LV",
+    "loss": "UCE minus CE",
+    "seeds": 5,
+    "mean": 13.143026287848295,
+    "sd": 22.629291205571484
+  },
+  {
+    "method": "Online EWC",
+    "metric": "RA",
+    "loss": "CE",
+    "seeds": 5,
+    "mean": 0.0003389135448492767,
+    "sd": 0.0007578337247784064
+  },
+  {
+    "method": "Online EWC",
+    "metric": "RA",
+    "loss": "UCE",
+    "seeds": 5,
+    "mean": 0.015766573830066574,
+    "sd": 0.014307152485758982
+  },
+  {
+    "method": "Online EWC",
+    "metric": "RA",
+    "loss": "UCE minus CE",
+    "seeds": 5,
+    "mean": 0.015427660285217297,
+    "sd": 0.014382546108018038
+  },
+  {
+    "method": "Online EWC",
+    "metric": "RV",
+    "loss": "CE",
+    "seeds": 5,
+    "mean": 0,
+    "sd": 0
+  },
+  {
+    "method": "Online EWC",
+    "metric": "RV",
+    "loss": "UCE",
+    "seeds": 5,
+    "mean": 6.377602385097,
+    "sd": 8.747451628918569
+  },
+  {
+    "method": "Online EWC",
+    "metric": "RV",
+    "loss": "UCE minus CE",
+    "seeds": 5,
+    "mean": 6.377602385097,
+    "sd": 8.747451628918569
+  },
+  {
+    "method": "Online EWC",
+    "metric": "AA",
+    "loss": "CE",
+    "seeds": 5,
+    "mean": 73.87487411767852,
+    "sd": 2.706183479864916
+  },
+  {
+    "method": "Online EWC",
+    "metric": "AA",
+    "loss": "UCE",
+    "seeds": 5,
+    "mean": 74.0238373386523,
+    "sd": 1.5133105548212855
+  },
+  {
+    "method": "Online EWC",
+    "metric": "AA",
+    "loss": "UCE minus CE",
+    "seeds": 5,
+    "mean": 0.14896322097377776,
+    "sd": 2.1880524373503194
+  },
+  {
+    "method": "Online EWC",
+    "metric": "PA",
+    "loss": "CE",
+    "seeds": 5,
+    "mean": 52.430805361527156,
+    "sd": 1.4643951113032938
+  },
+  {
+    "method": "Online EWC",
+    "metric": "PA",
+    "loss": "UCE",
+    "seeds": 5,
+    "mean": 54.98462362532588,
+    "sd": 1.1467812976525888
+  },
+  {
+    "method": "Online EWC",
+    "metric": "PA",
+    "loss": "UCE minus CE",
+    "seeds": 5,
+    "mean": 2.553818263798722,
+    "sd": 1.8943970680877715
+  },
+  {
+    "method": "SI",
+    "metric": "FG7",
+    "loss": "CE",
+    "seeds": 5,
+    "mean": 18.86955366676444,
+    "sd": 0.40293324093794697
+  },
+  {
+    "method": "SI",
+    "metric": "FG7",
+    "loss": "UCE",
+    "seeds": 5,
+    "mean": 22.22249721542004,
+    "sd": 3.1262886558942484
+  },
+  {
+    "method": "SI",
+    "metric": "FG7",
+    "loss": "UCE minus CE",
+    "seeds": 5,
+    "mean": 3.352943548655604,
+    "sd": 2.818348038139179
+  },
+  {
+    "method": "SI",
+    "metric": "Old5",
+    "loss": "CE",
+    "seeds": 5,
+    "mean": 0,
+    "sd": 0
+  },
+  {
+    "method": "SI",
+    "metric": "Old5",
+    "loss": "UCE",
+    "seeds": 5,
+    "mean": 4.967811721744969,
+    "sd": 3.5317839014750643
+  },
+  {
+    "method": "SI",
+    "metric": "Old5",
+    "loss": "UCE minus CE",
+    "seeds": 5,
+    "mean": 4.967811721744969,
+    "sd": 3.5317839014750643
+  },
+  {
+    "method": "SI",
+    "metric": "New2",
+    "loss": "CE",
+    "seeds": 5,
+    "mean": 66.04343783367554,
+    "sd": 1.410266343282813
+  },
+  {
+    "method": "SI",
+    "metric": "New2",
+    "loss": "UCE",
+    "seeds": 5,
+    "mean": 65.35921094960773,
+    "sd": 3.191778838663455
+  },
+  {
+    "method": "SI",
+    "metric": "New2",
+    "loss": "UCE minus CE",
+    "seeds": 5,
+    "mean": -0.6842268840678074,
+    "sd": 2.268427755792487
+  },
+  {
+    "method": "SI",
+    "metric": "A_Dice",
+    "loss": "CE",
+    "seeds": 5,
+    "mean": 22.264018402893452,
+    "sd": 0.6004920908243897
+  },
+  {
+    "method": "SI",
+    "metric": "A_Dice",
+    "loss": "UCE",
+    "seeds": 5,
+    "mean": 25.391938220910795,
+    "sd": 2.759147634964555
+  },
+  {
+    "method": "SI",
+    "metric": "A_Dice",
+    "loss": "UCE minus CE",
+    "seeds": 5,
+    "mean": 3.127919818017342,
+    "sd": 2.2695456352671073
+  },
+  {
+    "method": "SI",
+    "metric": "BWTR",
+    "loss": "CE",
+    "seeds": 5,
+    "mean": -99.85030185741591,
+    "sd": 0.13310480720599033
+  },
+  {
+    "method": "SI",
+    "metric": "BWTR",
+    "loss": "UCE",
+    "seeds": 5,
+    "mean": -93.73650657212018,
+    "sd": 4.211028058482226
+  },
+  {
+    "method": "SI",
+    "metric": "BWTR",
+    "loss": "UCE minus CE",
+    "seeds": 5,
+    "mean": 6.113795285295746,
+    "sd": 4.1150471453547866
+  },
+  {
+    "method": "SI",
+    "metric": "RMA",
+    "loss": "CE",
+    "seeds": 5,
+    "mean": 1.0617722905848515,
+    "sd": 0.021408563198164133
+  },
+  {
+    "method": "SI",
+    "metric": "RMA",
+    "loss": "UCE",
+    "seeds": 5,
+    "mean": 1.0593974619206572,
+    "sd": 0.011765698214932565
+  },
+  {
+    "method": "SI",
+    "metric": "RMA",
+    "loss": "UCE minus CE",
+    "seeds": 5,
+    "mean": -0.0023748286641942506,
+    "sd": 0.017941071057960466
+  },
+  {
+    "method": "SI",
+    "metric": "WCD",
+    "loss": "CE",
+    "seeds": 5,
+    "mean": 61.1148413917297,
+    "sd": 0.3853872372596325
+  },
+  {
+    "method": "SI",
+    "metric": "WCD",
+    "loss": "UCE",
+    "seeds": 5,
+    "mean": 55.582117727789445,
+    "sd": 1.7083265577178661
+  },
+  {
+    "method": "SI",
+    "metric": "WCD",
+    "loss": "UCE minus CE",
+    "seeds": 5,
+    "mean": -5.532723663940257,
+    "sd": 1.5030949824119548
+  },
+  {
+    "method": "SI",
+    "metric": "MYO",
+    "loss": "CE",
+    "seeds": 5,
+    "mean": 0,
+    "sd": 0
+  },
+  {
+    "method": "SI",
+    "metric": "MYO",
+    "loss": "UCE",
+    "seeds": 5,
+    "mean": 11.713632320397293,
+    "sd": 6.554226642926376
+  },
+  {
+    "method": "SI",
+    "metric": "MYO",
+    "loss": "UCE minus CE",
+    "seeds": 5,
+    "mean": 11.713632320397293,
+    "sd": 6.554226642926376
+  },
+  {
+    "method": "SI",
+    "metric": "LA",
+    "loss": "CE",
+    "seeds": 5,
+    "mean": 0,
+    "sd": 0
+  },
+  {
+    "method": "SI",
+    "metric": "LA",
+    "loss": "UCE",
+    "seeds": 5,
+    "mean": 0.012772557224203706,
+    "sd": 0.017816521508605743
+  },
+  {
+    "method": "SI",
+    "metric": "LA",
+    "loss": "UCE minus CE",
+    "seeds": 5,
+    "mean": 0.012772557224203706,
+    "sd": 0.017816521508605743
+  },
+  {
+    "method": "SI",
+    "metric": "LV",
+    "loss": "CE",
+    "seeds": 5,
+    "mean": 0,
+    "sd": 0
+  },
+  {
+    "method": "SI",
+    "metric": "LV",
+    "loss": "UCE",
+    "seeds": 5,
+    "mean": 9.843731169016701,
+    "sd": 21.64718194330461
+  },
+  {
+    "method": "SI",
+    "metric": "LV",
+    "loss": "UCE minus CE",
+    "seeds": 5,
+    "mean": 9.843731169016701,
+    "sd": 21.64718194330461
+  },
+  {
+    "method": "SI",
+    "metric": "RA",
+    "loss": "CE",
+    "seeds": 5,
+    "mean": 0,
+    "sd": 0
+  },
+  {
+    "method": "SI",
+    "metric": "RA",
+    "loss": "UCE",
+    "seeds": 5,
+    "mean": 0.10985704073215112,
+    "sd": 0.24564781088405319
+  },
+  {
+    "method": "SI",
+    "metric": "RA",
+    "loss": "UCE minus CE",
+    "seeds": 5,
+    "mean": 0.10985704073215112,
+    "sd": 0.24564781088405319
+  },
+  {
+    "method": "SI",
+    "metric": "RV",
+    "loss": "CE",
+    "seeds": 5,
+    "mean": 0,
+    "sd": 0
+  },
+  {
+    "method": "SI",
+    "metric": "RV",
+    "loss": "UCE",
+    "seeds": 5,
+    "mean": 3.159065521354497,
+    "sd": 7.053426958895615
+  },
+  {
+    "method": "SI",
+    "metric": "RV",
+    "loss": "UCE minus CE",
+    "seeds": 5,
+    "mean": 3.159065521354497,
+    "sd": 7.053426958895615
+  },
+  {
+    "method": "SI",
+    "metric": "AA",
+    "loss": "CE",
+    "seeds": 5,
+    "mean": 74.7335161801318,
+    "sd": 1.8432736559281466
+  },
+  {
+    "method": "SI",
+    "metric": "AA",
+    "loss": "UCE",
+    "seeds": 5,
+    "mean": 73.64103058121727,
+    "sd": 2.2457616743090565
+  },
+  {
+    "method": "SI",
+    "metric": "AA",
+    "loss": "UCE minus CE",
+    "seeds": 5,
+    "mean": -1.0924855989145414,
+    "sd": 2.329556637623164
+  },
+  {
+    "method": "SI",
+    "metric": "PA",
+    "loss": "CE",
+    "seeds": 5,
+    "mean": 57.353359487219265,
+    "sd": 2.0133372653239285
+  },
+  {
+    "method": "SI",
+    "metric": "PA",
+    "loss": "UCE",
+    "seeds": 5,
+    "mean": 57.077391317998185,
+    "sd": 4.761336670883979
+  },
+  {
+    "method": "SI",
+    "metric": "PA",
+    "loss": "UCE minus CE",
+    "seeds": 5,
+    "mean": -0.2759681692210819,
+    "sd": 2.9503212620154784
+  }
+]
