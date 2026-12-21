@@ -1,0 +1,19 @@
+{
+  "status": "complete",
+  "device": "NVIDIA RTX PRO 5000 72GB Blackwell",
+  "physical_gpu": 4,
+  "torch": "2.7.1+cu128",
+  "wall_seconds": 79532.64,
+  "allocated_bytes": 4004421632,
+  "time_limit_seconds": 86400,
+  "storage_limit_bytes": 50000000000,
+  "validation_screen_trajectories": 6,
+  "domain_test_trajectories": 10,
+  "steps_per_domain_trajectory": 42750,
+  "class_stages": 50,
+  "reused_class_stages": 5,
+  "mask_pairs": 15,
+  "reused_mask_trajectories": 2,
+  "normalization_checkpoints": 60,
+  "normalization_split": "validation"
+}

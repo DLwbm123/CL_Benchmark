@@ -1,0 +1,25 @@
+{
+  "endpoint": "FG-7, percentage points",
+  "contrast": "CLIP-CIS minus CoNuSeg",
+  "n": 9,
+  "seeds": 5,
+  "patient_alignment": "same ordered ground-truth counts across all eight labels, 9 distinct signatures",
+  "replicates": 20000,
+  "rng_seed": 20261213,
+  "delta_by_seed": [
+    0.5126827317494416,
+    -0.44993090422596776,
+    0.09645604519761974,
+    0.860187583108574,
+    0.5053807510424622
+  ],
+  "estimate": 0.3049552413744259,
+  "seed_only": [
+    -0.12209873457181526,
+    0.6502242761516988
+  ],
+  "seed_by_case": [
+    -2.9431902661628517,
+    3.604151760869668
+  ]
+}
