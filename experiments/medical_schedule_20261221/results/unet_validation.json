@@ -1,0 +1,72 @@
+[
+  {
+    "method": "ted",
+    "seed": 41,
+    "backbone": "U-Net",
+    "patients": 11,
+    "final": 72.30681116577578
+  },
+  {
+    "method": "ted",
+    "seed": 43,
+    "backbone": "U-Net",
+    "patients": 11,
+    "final": 76.54101337195083
+  },
+  {
+    "method": "ted",
+    "seed": 47,
+    "backbone": "U-Net",
+    "patients": 11,
+    "final": 60.610096830735976
+  },
+  {
+    "method": "ted",
+    "seed": 53,
+    "backbone": "U-Net",
+    "patients": 11,
+    "final": 74.43777762937033
+  },
+  {
+    "method": "ted",
+    "seed": 59,
+    "backbone": "U-Net",
+    "patients": 11,
+    "final": 67.41030381951862
+  },
+  {
+    "method": "cauaug",
+    "seed": 41,
+    "backbone": "U-Net",
+    "patients": 11,
+    "final": 75.63881106446787
+  },
+  {
+    "method": "cauaug",
+    "seed": 43,
+    "backbone": "U-Net",
+    "patients": 11,
+    "final": 73.61209866242713
+  },
+  {
+    "method": "cauaug",
+    "seed": 47,
+    "backbone": "U-Net",
+    "patients": 11,
+    "final": 81.61726088204728
+  },
+  {
+    "method": "cauaug",
+    "seed": 53,
+    "backbone": "U-Net",
+    "patients": 11,
+    "final": 73.04142436215481
+  },
+  {
+    "method": "cauaug",
+    "seed": 59,
+    "backbone": "U-Net",
+    "patients": 11,
+    "final": 76.34902321440005
+  }
+]
