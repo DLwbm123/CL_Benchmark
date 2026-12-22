@@ -1,0 +1,25 @@
+{
+  "purpose": "Limit optimization on later domains. Only the post-first epoch budget changes relative to the frozen medical schedules.",
+  "runs": [
+    {
+      "key": "ted",
+      "seed": 17,
+      "config": {
+        "id": "D",
+        "epochs": 8,
+        "lr": 0.00002,
+        "lam": 0.01
+      }
+    },
+    {
+      "key": "cauaug",
+      "seed": 17,
+      "config": {
+        "id": "D",
+        "epochs": 8,
+        "lr": 0.00002,
+        "lam": 0.001
+      }
+    }
+  ]
+}

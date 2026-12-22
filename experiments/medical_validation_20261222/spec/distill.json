@@ -1,0 +1,17 @@
+{
+  "purpose": "Return to G with batch size four. Larger foreground supervision corrected under-segmentation but earlier targets were lost during later updates. Increase only CauAug distillation from 0.001 to 0.004 so the two teacher losses have more weight relative to the reweighted segmentation term. Validate acquisition before accepting any apparent retention benefit.",
+  "runs": [
+    {
+      "key": "cauaug",
+      "seed": 17,
+      "config": {
+        "id": "I",
+        "epochs": 8,
+        "lr": 0.00002,
+        "lam": 0.004,
+        "spatial": 1,
+        "foreground": 8
+      }
+    }
+  ]
+}

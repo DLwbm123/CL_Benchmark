@@ -1,0 +1,27 @@
+{
+  "purpose": "Foreground under-segmentation in validation is seen on multiple prior domains for both methods. Use an 8:1 foreground-to-background coefficient on the CE term only, normalized by weight sum. Training-set foreground fractions are 1.2% to 2.6%, consistent with weights near the square root of the imbalance ratio. Hold the flattened Dice, KD terms, 8 epochs, first site and inference at their original settings. Contrast with D. Do not change the prediction cutoff.",
+  "runs": [
+    {
+      "key": "cauaug",
+      "seed": 17,
+      "config": {
+        "id": "F",
+        "epochs": 8,
+        "lr": 0.00002,
+        "lam": 0.001,
+        "foreground": 8
+      }
+    },
+    {
+      "key": "ted",
+      "seed": 17,
+      "config": {
+        "id": "F",
+        "epochs": 8,
+        "lr": 0.00002,
+        "lam": 0.01,
+        "foreground": 8
+      }
+    }
+  ]
+}

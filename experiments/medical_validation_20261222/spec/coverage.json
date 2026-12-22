@@ -1,0 +1,17 @@
+{
+  "purpose": "Training masks differ across sites in mean horizontal location (43% to 54.4%) and median foreground linear extent (38.9 to 52.8 pixels). Test a wider range of geometries at training only. Change strength from 1 to 1.55 relative to G at unchanged probability and with all other parameters fixed.",
+  "runs": [
+    {
+      "key": "cauaug",
+      "seed": 17,
+      "config": {
+        "id": "K",
+        "epochs": 8,
+        "lr": 0.00002,
+        "lam": 0.001,
+        "spatial": 1.55,
+        "foreground": 8
+      }
+    }
+  ]
+}

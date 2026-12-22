@@ -1,0 +1,61 @@
+{
+  "purpose": "Seed 23 validation confirmation with a shared first stage, compared with the original 50-epoch schedules. Test results are unavailable to selection.",
+  "runs": [
+    {
+      "key": "ted",
+      "seed": 23,
+      "config": {
+        "id": "G",
+        "epochs": 8,
+        "lr": 0.00002,
+        "lam": 0.01,
+        "spatial": 1,
+        "foreground": 8
+      }
+    },
+    {
+      "key": "cauaug",
+      "seed": 23,
+      "config": {
+        "id": "G",
+        "epochs": 8,
+        "lr": 0.00002,
+        "lam": 0.001,
+        "spatial": 1,
+        "foreground": 8
+      }
+    },
+    {
+      "key": "cauaug",
+      "seed": 23,
+      "config": {
+        "id": "I",
+        "epochs": 8,
+        "lr": 0.00002,
+        "lam": 0.004,
+        "spatial": 1,
+        "foreground": 8
+      }
+    },
+    {
+      "key": "ted",
+      "seed": 23,
+      "config": {
+        "id": "O",
+        "lr": 0.00002,
+        "lam": 0.01,
+        "epochs": 50
+      }
+    },
+    {
+      "key": "cauaug",
+      "seed": 23,
+      "config": {
+        "id": "O",
+        "lr": 0.00002,
+        "lam": 0.001,
+        "epochs": 50
+      }
+    }
+  ]
+}

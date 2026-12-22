@@ -1,0 +1,18 @@
+{
+  "purpose": "CauAug G helped final Dice but BIDMC fell to 12.4 at site 5. Check the train versus inference batch-size discrepancy by processing one training slice at a time after site 1, keeping both CauAug branches and G augmentation and class weights. Halve the Adam rate and train four epochs to obtain a comparable nominal sum of step sizes to G. Batch size changes and optimizer settings are jointly evaluated.",
+  "runs": [
+    {
+      "key": "cauaug",
+      "seed": 17,
+      "config": {
+        "id": "H",
+        "epochs": 4,
+        "lr": 0.00001,
+        "lam": 0.001,
+        "spatial": 1,
+        "foreground": 8,
+        "batch": 1
+      }
+    }
+  ]
+}

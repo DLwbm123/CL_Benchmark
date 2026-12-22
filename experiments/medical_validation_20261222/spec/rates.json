@@ -1,0 +1,18 @@
+{
+  "purpose": "Close the whole-model augmentation, batch-size and global KD search. With G, site 1 fell from 73.06 to 12.4 after site 5. Test a separate optimizer hypothesis using G with a five-fold smaller encoder and bridge learning rate. Decoder and final layer keep the same rate. All parameters train with the same Adam algorithm. No task-specific changes.",
+  "runs": [
+    {
+      "key": "cauaug",
+      "seed": 17,
+      "config": {
+        "id": "J",
+        "epochs": 8,
+        "lr": 0.00002,
+        "lam": 0.001,
+        "spatial": 1,
+        "foreground": 8,
+        "encoder_rate": 0.2
+      }
+    }
+  ]
+}

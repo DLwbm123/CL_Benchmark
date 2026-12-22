@@ -1,0 +1,27 @@
+{
+  "purpose": "Tuning a conventional spatial augmentation range after observing cross-centre differences in training scale and location. Relative to D change only the training-time geometry, with probability 0.8, max rotation 10 degrees, both shifts up to 8% and zoom 0.8 to 1.25. All sites and seeds follow one rule. Mask interpolation is nearest neighbour. Reuse site one.",
+  "runs": [
+    {
+      "key": "ted",
+      "seed": 17,
+      "config": {
+        "id": "E",
+        "epochs": 8,
+        "lr": 0.00002,
+        "lam": 0.01,
+        "spatial": 1
+      }
+    },
+    {
+      "key": "cauaug",
+      "seed": 17,
+      "config": {
+        "id": "E",
+        "epochs": 8,
+        "lr": 0.00002,
+        "lam": 0.001,
+        "spatial": 1
+      }
+    }
+  ]
+}

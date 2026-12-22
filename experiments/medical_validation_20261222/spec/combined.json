@@ -1,0 +1,29 @@
+{
+  "purpose": "D, E, F showed both spatial variation and class imbalance. Complete their 2 x 2 control by combining the same 8:1 class weight and spatial augmentation on stages 2 to 6. Check for over-segmentation, eligibility, and the remaining gap to the frozen validation target.",
+  "runs": [
+    {
+      "key": "cauaug",
+      "seed": 17,
+      "config": {
+        "id": "G",
+        "epochs": 8,
+        "lr": 0.00002,
+        "lam": 0.001,
+        "spatial": 1,
+        "foreground": 8
+      }
+    },
+    {
+      "key": "ted",
+      "seed": 17,
+      "config": {
+        "id": "G",
+        "epochs": 8,
+        "lr": 0.00002,
+        "lam": 0.01,
+        "spatial": 1,
+        "foreground": 8
+      }
+    }
+  ]
+}
