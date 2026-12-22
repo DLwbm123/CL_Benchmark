@@ -1,0 +1,11 @@
+method,seed,candidate,total_optimizer_steps,best_epoch_1,best_epoch_2,best_epoch_3,best_epoch_4,best_epoch_5,best_epoch_6
+ted,1,G,7744,26,7,1,8,8,5
+ted,2,G,7744,48,8,8,8,3,8
+ted,3,G,7744,49,7,8,4,5,4
+ted,4,G,7744,30,7,6,8,8,4
+ted,5,G,7744,37,8,4,5,8,4
+cauaug,1,I,7744,28,7,1,6,6,6
+cauaug,2,I,7744,43,8,8,5,5,4
+cauaug,3,I,7744,32,7,3,5,2,4
+cauaug,4,I,7744,43,7,6,6,5,7
+cauaug,5,I,7744,23,6,4,7,8,4
