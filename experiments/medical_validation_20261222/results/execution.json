@@ -1,0 +1,47 @@
+{
+  "device": 7,
+  "start": "2026-12-22T02:56:53Z",
+  "time": "2026-12-22T15:13:02Z",
+  "status": "complete",
+  "duration_seconds": 44168.232326984406,
+  "actual_disk_bytes": 1605689344,
+  "validation": {
+    "valid_development": 17,
+    "validation_scores": 1122,
+    "tags": [
+      "cauaug_17_D",
+      "cauaug_17_E",
+      "cauaug_17_F",
+      "cauaug_17_G",
+      "cauaug_17_H",
+      "cauaug_17_I",
+      "cauaug_17_J",
+      "cauaug_17_K",
+      "cauaug_23_G",
+      "cauaug_23_I",
+      "cauaug_23_O",
+      "ted_17_D",
+      "ted_17_E",
+      "ted_17_F",
+      "ted_17_G",
+      "ted_23_G",
+      "ted_23_O"
+    ],
+    "verified_test_runs": 10,
+    "verified_test_scores": 2170
+  },
+  "stage_finish_utc": {
+    "duration": "2026-12-22T03:59:31Z",
+    "geometry": "2026-12-22T05:02:36Z",
+    "foreground": "2026-12-22T06:02:13Z",
+    "combined": "2026-12-22T07:00:50Z",
+    "single": "2026-12-22T07:19:55Z",
+    "distill": "2026-12-22T07:49:05Z",
+    "rates": "2026-12-22T08:20:22Z",
+    "coverage": "2026-12-22T08:49:16Z",
+    "confirm": "2026-12-22T13:10:50Z",
+    "decision": "2026-12-22T13:10:52Z",
+    "finalfit": "2026-12-22T15:01:33Z",
+    "evaluation": "2026-12-22T15:13:01Z"
+  }
+}

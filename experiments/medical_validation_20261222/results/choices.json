@@ -1,0 +1,235 @@
+{
+  "finalized": true,
+  "created": 1797945052.1460085,
+  "selected": {
+    "ted": {
+      "id": "G",
+      "epochs": 8,
+      "lr": 2e-05,
+      "lam": 0.01,
+      "spatial": 1,
+      "foreground": 8
+    },
+    "cauaug": {
+      "id": "I",
+      "epochs": 8,
+      "lr": 2e-05,
+      "lam": 0.004,
+      "spatial": 1,
+      "foreground": 8
+    }
+  },
+  "decisions": {
+    "ted": {
+      "previous_17": 62.814548319166555,
+      "previous_23": 68.4000298962618,
+      "acquisition_minimum": 73.52332731884611,
+      "target": 65.26120056347031,
+      "candidates": {
+        "D": {
+          "configuration": {
+            "id": "D",
+            "epochs": 8,
+            "lr": 2e-05,
+            "lam": 0.01
+          },
+          "final_17": 58.27465167858431,
+          "acquisition_17": 76.55686705369594,
+          "updates": 3944,
+          "meets_dev_goal": false,
+          "qualifies": false
+        },
+        "E": {
+          "configuration": {
+            "id": "E",
+            "epochs": 8,
+            "lr": 2e-05,
+            "lam": 0.01,
+            "spatial": 1
+          },
+          "final_17": 63.31183858942666,
+          "acquisition_17": 79.1715594938076,
+          "updates": 3944,
+          "meets_dev_goal": false,
+          "qualifies": false
+        },
+        "F": {
+          "configuration": {
+            "id": "F",
+            "epochs": 8,
+            "lr": 2e-05,
+            "lam": 0.01,
+            "foreground": 8
+          },
+          "final_17": 64.43423870634611,
+          "acquisition_17": 78.91633708776459,
+          "updates": 3944,
+          "meets_dev_goal": false,
+          "qualifies": true
+        },
+        "G": {
+          "configuration": {
+            "id": "G",
+            "epochs": 8,
+            "lr": 2e-05,
+            "lam": 0.01,
+            "spatial": 1,
+            "foreground": 8
+          },
+          "final_17": 71.44791256995741,
+          "acquisition_17": 80.266608260905,
+          "updates": 3944,
+          "meets_dev_goal": true,
+          "qualifies": true,
+          "final_23": 65.56816760125345,
+          "acquisition_23": 80.25758721934955,
+          "mean_delta": 2.9007509778912492,
+          "passes": true
+        }
+      },
+      "winner": "G"
+    },
+    "cauaug": {
+      "previous_17": 59.9156909177635,
+      "previous_23": 67.67871136778759,
+      "acquisition_minimum": 72.29340132689119,
+      "target": 71.05172363709943,
+      "candidates": {
+        "D": {
+          "configuration": {
+            "id": "D",
+            "epochs": 8,
+            "lr": 2e-05,
+            "lam": 0.001
+          },
+          "final_17": 57.26573112875655,
+          "acquisition_17": 76.95205050128719,
+          "updates": 3944,
+          "meets_dev_goal": false,
+          "qualifies": false
+        },
+        "E": {
+          "configuration": {
+            "id": "E",
+            "epochs": 8,
+            "lr": 2e-05,
+            "lam": 0.001,
+            "spatial": 1
+          },
+          "final_17": 63.96255644266384,
+          "acquisition_17": 79.6727829593461,
+          "updates": 3944,
+          "meets_dev_goal": false,
+          "qualifies": true
+        },
+        "F": {
+          "configuration": {
+            "id": "F",
+            "epochs": 8,
+            "lr": 2e-05,
+            "lam": 0.001,
+            "foreground": 8
+          },
+          "final_17": 66.29208788935631,
+          "acquisition_17": 76.81548650750553,
+          "updates": 3944,
+          "meets_dev_goal": false,
+          "qualifies": true
+        },
+        "G": {
+          "configuration": {
+            "id": "G",
+            "epochs": 8,
+            "lr": 2e-05,
+            "lam": 0.001,
+            "spatial": 1,
+            "foreground": 8
+          },
+          "final_17": 66.80187524338412,
+          "acquisition_17": 77.53814189848656,
+          "updates": 3944,
+          "meets_dev_goal": false,
+          "qualifies": true,
+          "final_23": 68.91270297805593,
+          "acquisition_23": 80.02111875778297,
+          "mean_delta": 4.060087967944476,
+          "passes": true
+        },
+        "H": {
+          "configuration": {
+            "id": "H",
+            "epochs": 4,
+            "lr": 1e-05,
+            "lam": 0.001,
+            "spatial": 1,
+            "foreground": 8,
+            "batch": 1
+          },
+          "final_17": 50.933197050199944,
+          "acquisition_17": 76.67260000236864,
+          "updates": 7860,
+          "meets_dev_goal": false,
+          "qualifies": false
+        },
+        "I": {
+          "configuration": {
+            "id": "I",
+            "epochs": 8,
+            "lr": 2e-05,
+            "lam": 0.004,
+            "spatial": 1,
+            "foreground": 8
+          },
+          "final_17": 65.85536862474048,
+          "acquisition_17": 78.52962361041303,
+          "updates": 3944,
+          "meets_dev_goal": false,
+          "qualifies": true,
+          "final_23": 70.40086737398211,
+          "acquisition_23": 80.94908481333009,
+          "mean_delta": 4.330916856585752,
+          "passes": true
+        },
+        "J": {
+          "configuration": {
+            "id": "J",
+            "epochs": 8,
+            "lr": 2e-05,
+            "lam": 0.001,
+            "spatial": 1,
+            "foreground": 8,
+            "encoder_rate": 0.2
+          },
+          "final_17": 62.85662753216866,
+          "acquisition_17": 74.15735384163166,
+          "updates": 3944,
+          "meets_dev_goal": false,
+          "qualifies": true
+        },
+        "K": {
+          "configuration": {
+            "id": "K",
+            "epochs": 8,
+            "lr": 2e-05,
+            "lam": 0.001,
+            "spatial": 1.55,
+            "foreground": 8
+          },
+          "final_17": 65.53040440967813,
+          "acquisition_17": 78.24701849634111,
+          "updates": 3944,
+          "meets_dev_goal": false,
+          "qualifies": true
+        }
+      },
+      "winner": "I"
+    }
+  },
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ]
+}
