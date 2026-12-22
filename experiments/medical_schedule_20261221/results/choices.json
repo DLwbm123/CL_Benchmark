@@ -1,0 +1,35 @@
+{
+  "finalized": true,
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "selected": {
+    "ted": {
+      "id": "C",
+      "lr": 2e-05,
+      "lam": 0.01
+    },
+    "cauaug": {
+      "id": "B",
+      "lr": 2e-05,
+      "lam": 0.001
+    }
+  },
+  "created_utc": 1797893890.911622,
+  "use": "prospective validation choices only",
+  "ranking": {
+    "ted": [
+      "C",
+      "B",
+      "A"
+    ],
+    "cauaug": [
+      "B",
+      "A"
+    ]
+  }
+}
