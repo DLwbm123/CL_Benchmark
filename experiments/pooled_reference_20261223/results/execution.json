@@ -1,0 +1,21 @@
+{
+  "start_utc": "2026-12-23T02:02:40Z",
+  "finish_utc": "2026-12-23T09:30:29Z",
+  "storage_bytes": 235450368,
+  "duration_s": 26868.6,
+  "device": 4,
+  "workers_remaining": 0,
+  "audit": {
+    "verified_training": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "validation_patient_scores": 12750,
+    "test_patient_scores": 310,
+    "test_sites": 6,
+    "matched_previous_label_totals": true
+  }
+}
