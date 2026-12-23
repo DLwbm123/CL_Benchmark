@@ -1,0 +1,67 @@
+{
+  "sites": [
+    "BIDMC",
+    "HK",
+    "ISBI",
+    "UCL",
+    "ISBI_1.5",
+    "I2CVB"
+  ],
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "train": [
+    301,
+    168,
+    345,
+    166,
+    582,
+    704
+  ],
+  "patients": {
+    "train": [
+      7,
+      7,
+      18,
+      7,
+      18,
+      11
+    ],
+    "val": [
+      2,
+      2,
+      4,
+      2,
+      4,
+      3
+    ],
+    "test": [
+      3,
+      3,
+      8,
+      4,
+      8,
+      5
+    ]
+  },
+  "batch": 8,
+  "epochs": 150,
+  "updates": 42600,
+  "train_pool": 2266,
+  "lr": [
+    0.008,
+    0.004
+  ],
+  "decay_after": 80,
+  "optimizer": "SGD",
+  "loss": "cross entropy",
+  "model": "ResUNet32 mid",
+  "primary": "last",
+  "sensitivity": "validation",
+  "validation_rule": "earliest maximum of six-site average foreground Dice",
+  "device_index": 4
+}
