@@ -1,0 +1,24 @@
+{
+  "config": {
+    "method": "cauaug",
+    "variant": 2,
+    "scaled": true,
+    "multiplier": 0.1,
+    "weight": 0.001
+  },
+  "split": "val",
+  "seed": 23,
+  "updates": 42750,
+  "values": {
+    "frozen": {
+      "acquisition": 58.70118784206863,
+      "final": 34.512330034839174,
+      "BWTR": -50.108789009192165
+    },
+    "slice": {
+      "acquisition": 60.39485653913791,
+      "final": 41.07517056659609,
+      "BWTR": -37.9256139086702
+    }
+  }
+}

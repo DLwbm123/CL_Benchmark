@@ -1,0 +1,24 @@
+{
+  "config": {
+    "method": "ted",
+    "variant": 2,
+    "scaled": true,
+    "multiplier": 0.1,
+    "weight": 0.01
+  },
+  "split": "val",
+  "seed": 17,
+  "updates": 42750,
+  "values": {
+    "frozen": {
+      "acquisition": 48.586961712038196,
+      "final": 8.104180101971076,
+      "BWTR": -85.50829659111457
+    },
+    "slice": {
+      "acquisition": 49.45464903925461,
+      "final": 23.363872561907414,
+      "BWTR": -61.64474394315606
+    }
+  }
+}
