@@ -1,0 +1,55 @@
+{
+  "finalized": true,
+  "validation": {
+    "ted": {
+      "delta": [
+        32.10907230858107,
+        27.627628389533562
+      ],
+      "gain": 29.868350349057316,
+      "acquisition_delta": [
+        9.287554800896054,
+        16.287448948291797
+      ],
+      "acquisition_gain": 12.787501874593925,
+      "accepted": true
+    },
+    "cauaug": {
+      "delta": [
+        8.165070024243207,
+        7.613265321743668
+      ],
+      "gain": 7.8891676729934375,
+      "acquisition_delta": [
+        2.7424963959772413,
+        7.645256671338153
+      ],
+      "acquisition_gain": 5.193876533657697,
+      "accepted": true
+    }
+  },
+  "choices": {
+    "ted": {
+      "method": "ted",
+      "variant": 1,
+      "scaled": true,
+      "multiplier": 1.0,
+      "weight": 0.01,
+      "mode": "slice",
+      "fg": 8
+    },
+    "cauaug": {
+      "method": "cauaug",
+      "variant": 0,
+      "scaled": true,
+      "multiplier": 1.0,
+      "weight": 0.001,
+      "mode": "slice",
+      "fg": 8
+    }
+  },
+  "dev": [
+    17,
+    23
+  ]
+}
