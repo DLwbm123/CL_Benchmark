@@ -1,0 +1,70 @@
+{
+  "seeds": {
+    "D": 4,
+    "C": 2,
+    "O": 3
+  },
+  "jobs": [
+    [
+      "D",
+      "gem",
+      6
+    ],
+    [
+      "D",
+      "gpm",
+      6
+    ],
+    [
+      "O",
+      "der",
+      4
+    ]
+  ],
+  "purpose": "Complete the three qualitative grids with final checkpoints only. Preserve the same first test examples, stage, geometry and all output components. No training, parameter selection or new performance comparisons.",
+  "rule": "For Domain-CL reuse UCL and evaluate the other five sites. For Organ-CL evaluate DER with the original task heads on all four targets. For Class-CL reuse the seven-class predictions of the same cardiac test case. Verify all scores before drawing. Freeze rows and the order of nine methods before new inference.",
+  "methods": {
+    "D": [
+      "sgd",
+      "ewc_on",
+      "er",
+      "gem",
+      "gpm",
+      "dan",
+      "ted",
+      "cauaug",
+      "joint"
+    ],
+    "C": [
+      "sgd",
+      "ewc_on",
+      "er",
+      "gem",
+      "gpm",
+      "dan",
+      "mib",
+      "ewf",
+      "joint"
+    ],
+    "O": [
+      "sgd",
+      "ewc_on",
+      "er",
+      "gem",
+      "der",
+      "gpm",
+      "dan",
+      "clnet",
+      "joint"
+    ]
+  },
+  "budget": {
+    "initial_bytes": 0,
+    "expected_peak_bytes": 350000000,
+    "guard_bytes": 1800000000,
+    "max_bytes": 50000000000,
+    "wall_seconds": 1800
+  },
+  "stop": "Finish after 14 required checks. Stop on a failed archive check or a time or storage limit. Leave other runs untouched.",
+  "metrics": "Existing per-case foreground Dice pooled within each site or target. Maximum allowable absolute discrepancy 1e-7 percentage points."
+}

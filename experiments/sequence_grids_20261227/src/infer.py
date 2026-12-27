@@ -1,0 +1,111 @@
+from pathlib import Path as P
+import sys,os,time
+sys.path.insert(0,str(P.cwd()/'src'))
+from support import *
+import random
+import torch,h5py,numpy as np
+
+def safe(p,mmap=True):
+ with p.open('rb') as f:magic=f.read(4)
+ return torch.load(p,weights_only=True,map_location='cpu',mmap=mmap and magic==b'PK\x03\x04')
+
+def log(**kw):
+ print(json.dumps(dict(sec=round(time.time()-start,2),**kw),allow_nan=False),flush=True)
+start=time.time()
+plan=rd('state/plan.json');seed=plan['seeds'];lane=os.environ['LANE']
+assert os.environ['CUDA_VISIBLE_DEVICES']==os.environ['DEVICE_UUID'] and torch.cuda.device_count()==1
+torch.set_num_threads(1)
+torch.cuda.set_per_process_memory_fraction(.14)
+torch.backends.cuda.matmul.allow_tf32=False
+torch.backends.cudnn.allow_tf32=False
+torch.backends.cudnn.deterministic=True
+torch.backends.cudnn.benchmark=False
+torch.cuda.init()
+assert torch.__version__.startswith('2.7.1')
+def gpucheck():
+ rec=sp.check_output(['nvidia-smi','--query-compute-apps=gpu_uuid,pid,process_name,used_memory','--format=csv,noheader,nounits'],text=True)
+ hits=[v.split(', ') for v in rec.splitlines() if len(v.split(', '))>=3 and v.split(', ')[1]==str(os.getpid())]
+ if hits: assert all(h[0]==os.environ['DEVICE_UUID'] and P(h[2]).name.startswith('python')for h in hits)
+ log(pid=os.getpid(),device=os.environ['DEVICE_INDEX'],process=[h[2:]for h in hits],reserved_MiB=round(torch.cuda.max_memory_reserved()/2**20,2))
+gpucheck()
+os.environ['ROOT_PATH']=str(base)
+code=e/'20261026/code';sys.path[:0]=[str(code),str(e/'20261213_01/src')]
+from datasets.seq_prostate import SequentialProstate as D
+from datasets.seq_task_incre import SequentialTaskIncre as O
+datasets={'D':D,'O':O}
+torch.set_num_threads(1)
+def build(j,k,t,rec,i):
+ args=Namespace(model=k,multihead=j=='O',baseline_size='mid',controlType='linear',rnk_ratio=.5,lr=.008,lr_decay_rate=.5,lr_decay_epoch=80,GPU_ids='0',inputsize=256)
+ net=datasets[j].get_backbone(args)
+ return net,rec
+def match(j,k,t,d,i,a):
+ c=e/'20261217_01/private'
+ actual=dice(a)
+ name='domain' if j=='D' else 'organ'
+ expected=rd(c/f'{name}_{k}_{i}.json')['data'][d][0]
+ gap=abs(float(actual.mean())-float(expected))
+ assert gap<=1e-7,(j,k,t,d,'score mismatch',gap,float(actual.mean()),float(expected))
+ return dict(level='site',max_error_pp=gap,score=float(actual.mean()),archive=float(expected))
+def ready(j,k,t,d):
+ p=stem(j,k,t,d)
+ return p.with_suffix('.npz').is_file() and p.with_suffix('.json').is_file() and rd(p.with_suffix('.json')).get('passed')
+def emit(j,k,t,d,i,pred,y,ends):
+ p=stem(j,k,t,d)
+ assert pred.shape==y.shape and pred.dtype==np.uint8
+ labels=[1]
+ assert pred.max()<=max(labels)
+ a=counts(pred,y,ends,labels)
+ assert (a[:,:,2]>0).all()
+ result=match(j,k,t,d,i,a)
+ tmp=p.with_suffix('.tmp')
+ with tmp.open('wb') as z:np.savez_compressed(z,pred=pred)
+ tmp.replace(p.with_suffix('.npz'))
+ meta=dict(group=j,method=k,stage=t,dataset=d,seed=i,cases=len(ends),slices=len(pred),passed=True,**result)
+ save(p.with_suffix('.json'),dict(**meta,volumes=a.tolist()))
+ log(**meta)
+@torch.no_grad()
+def predict(net,j,k,t,d,i,x):
+ a=torch.from_numpy(x)[:,None].cuda()
+ data=[]
+ for v in a.split(12):
+  z=net(v,d)
+  assert torch.isfinite(z).all()
+  data.append(z.argmax(1).byte())
+ return torch.cat(data,dim=0).cpu().numpy()
+def run_standard(j):
+ i=seed[j]
+ tests=sorted({d for group,k,t in specs() if group==j for d in data_indices(j,t)})
+ dataset={d:read_test(j,d) for d in tests}
+ log(group=j,seed=i,totals=[[len(v[2]),len(v[1])]for v in dataset.values()])
+ fail=0
+ for group,k,t in specs():
+  if j!=group:continue
+  ds=[d for d in tests if d in data_indices(j,t) and not ready(j,k,t,d)]
+  if not ds:continue
+  try:
+   random.seed(i);np.random.seed(i);torch.manual_seed(i)
+   rec=safe(file(j,k,t,i))
+   net,sd=build(j,k,t,rec,i)
+   net.load_state_dict(sd,strict=True)
+   net=net.cuda().eval()
+   del rec,sd
+   for d in ds:
+    x,y,ends=dataset[d]
+    pred=predict(net,j,k,t,d,i,x)
+    emit(j,k,t,d,i,pred,y,ends)
+    del pred
+  except Exception as ex:
+   import traceback
+   log(failed=[j,k,t],error=type(ex).__name__)
+   traceback.print_exc()
+   if isinstance(ex,torch.cuda.OutOfMemoryError):raise
+   fail+=1
+  finally:
+   net=sd=rec=None
+   gc.collect()
+ if fail:log(unresolved=fail)
+ return fail
+fail=run_standard(specs()[0][0])
+gpucheck()
+log(done=True,failures=fail)
+sys.exit(1 if fail else 0)
