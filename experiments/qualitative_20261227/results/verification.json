@@ -1,0 +1,43 @@
+{
+  "comparisons": 67,
+  "stages": 43,
+  "slice_predictions": 37988,
+  "case_predictions": 655,
+  "max_abs_difference_pp": 2.777765672590249e-06,
+  "settings": {
+    "D": {
+      "comparisons": 12,
+      "stages": 12,
+      "slice_predictions": 1200,
+      "case_predictions": 48,
+      "max_abs_difference_pp": 7.105427357601002e-15
+    },
+    "C": {
+      "comparisons": 12,
+      "stages": 12,
+      "slice_predictions": 16200,
+      "case_predictions": 108,
+      "max_abs_difference_pp": 1.4210854715202004e-14
+    },
+    "O": {
+      "comparisons": 38,
+      "stages": 14,
+      "slice_predictions": 19318,
+      "case_predictions": 459,
+      "max_abs_difference_pp": 4.263256414560601e-14
+    },
+    "F": {
+      "comparisons": 5,
+      "stages": 5,
+      "slice_predictions": 1270,
+      "case_predictions": 40,
+      "max_abs_difference_pp": 2.777765672590249e-06
+    }
+  },
+  "seeds": {
+    "D": 4,
+    "C": 2,
+    "O": 3,
+    "F": 5
+  }
+}
