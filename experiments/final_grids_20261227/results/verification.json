@@ -1,0 +1,27 @@
+{
+  "all": {
+    "comparisons": 73,
+    "slice_predictions": 29362,
+    "max_error_pp": 4.263256414560601e-14
+  },
+  "new": {
+    "comparisons": 35,
+    "slice_predictions": 6510,
+    "max_error_pp": 1.4210854715202004e-14
+  },
+  "D": {
+    "comparisons": 42,
+    "slice_predictions": 7210,
+    "max_error_pp": 1.4210854715202004e-14
+  },
+  "C": {
+    "comparisons": 7,
+    "slice_predictions": 9450,
+    "max_error_pp": 1.4210854715202004e-14
+  },
+  "O": {
+    "comparisons": 24,
+    "slice_predictions": 12702,
+    "max_error_pp": 4.263256414560601e-14
+  }
+}
